@@ -1,0 +1,37 @@
+# 📚 COMANDOS
+
+| /re \[activar/desactivar] | Activar/desactivar susurro.                                                                                                                                                                               |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| /paquete | Estado de asesino claro.                                                                                                                                                                                    |
+| /publicación | Envía un mensaje al chat global.                                                                                                                                                                      |
+| /s \[puntos] | Agrega puntos a la Fuerza.                                                                                                                                                                                |
+| /a \[puntos] | Agrega puntos a la agilidad.                                                                                                                                                                                 |
+| /v \[puntos] | Agrega puntos a la vida.                                                                                                                                                                                    || /e \[puntos] | Agrega puntos a la Energía.                                                                                                                                                                                  |
+| /c \[puntos] | Agrega puntos al comando.                                                                                                                                                                                 |
+| /re \[activar/desactivar] | Activar/desactivar solicitudes en el juego.                                                                                                                                                                      |
+| /mover | Mover a un mapa.                                                                                                                                                                                          |
+| /ware | Cambiar de almacén.                                                                                                                                                                                       |
+| /leer | <p>restablece los puntos de estadísticas de tu personaje.<br>250M Zen tarifa por NON VIP<br>50M Zen tarifa por VIP</p> |
+| /mlreset | <p>Restablece tus puntos de habilidad maestra.<br>250M Zen tarifa para NON VIP<br>50M Zen tarifa para VIP</p> || /paquete \| /desempaquetar | Montar/Desmontar Joyas.                                                                                                                                                                            |
+| Presione F8 | Para abrir la ventana de clasificación.                                                                                                                                                                                 |
+| /r | Utilice este comando en el evento de prueba.                                                                                                                                                                         |
+| /guerra | Desafía a otro gremio.                                                                                                                                                                                |
+| /offstore | Abra la tienda personalizada sin conexión.                                                                                                                                                                              |
+| /bloquear (Contraseña) | Usar este comando le costará 100 HP (puntos de caza) para bloquear sus artículos al salir de su cuenta, incluso si alguien quiere vender sus artículos a algún NPC. Tampoco puedes eliminar caracteres. |
+| /unlock (Contraseña | Usar este comando le costará 100 HP (puntos de caza) para desbloquear los elementos en su cuenta (consulte /lock(Contraseña). || /setparty (Contraseña) | Crea una fiesta con una contraseña.                                                                                                                                                                         |
+| /joinparty (Contraseña) | Para unirse a la fiesta usando una contraseña.                                                                                                                                                                     |
+| /restablecer | Usar este comando te costará **15 000 WC** restablecer tus puntos de logro.                                                                                                                        |
+| /renombrar \<charname> | Usar este comando te costará **15,000 WC** por el nombre de tu personaje. **¡Importante no debes estar en el gremio!** |
+| /tierras de cultivo | Este comando muestra el tiempo restante en el mapa de tierras agrícolas |
+
+| Presione F10 | Función de cámara 3D.                                                                                                                                                                                                 |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- || Presione F11 | Para restaurar la cámara 3D predeterminada |
+| Presione F12 | Para poner el cliente en modo bandeja/ocultar con bajo consumo de CPU |
+| Presione F7 | Para abrir Advance Antilag System |
+| Mantenga presionada la tecla CTRL + clic derecho en los elementos | Para vender artículos automáticamente en npc |
+| /changeclass dw/dk/wz/elf/mg/dl/su/rf | Esto le costará 20 000 wCoins. No puedes cambiar de clase mientras el personaje tenga elementos equipados. Además, se restablecerán el nivel de maestro, la misión y la habilidad del personaje. Sin embargo, tus estadísticas y reinicios siguen intactos. |
+| /clearinv | Para eliminar todos los artículos de su inventario (no los artículos equipados): verifique dos veces su inventario/bolsa antes de ejecutar este comando. No reembolsaremos ningún artículo perdido debido a negligencia del jugador.                       || /evo | Cambiar de clase a 2º y 3º - Cuesta 1.800.000.000 zen.                                                                                                                                                               |
+| /ooh | Almacén abierto (bóveda) solo para VIP.                                                                                                                                                                                   |
+
+
+---

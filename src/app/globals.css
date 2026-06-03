@@ -1,26 +1,532 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Premium Light Mode (Default) */
+  --background: #fcfcfd;
+  --foreground: #0f172a; /* Slate 900 */
+  
+  --primary: #9c7217; /* Rich deep gold for high contrast on white */
+  --primary-hover: #7b5910;
+  --primary-rgb: 156, 114, 23;
+  
+  --muted: #475569; /* Slate 600 */
+  --border: #e2e8f0; /* Slate 200 */
+  
+  --card: #ffffff;
+  --sidebar: #f8fafc; /* Slate 50 */
+}
+
+.dark {
+  /* Premium Dark Mode */
+  --background: #090b11;
+  --foreground: #e2e8f0; /* Slate 200 */
+  
+  --primary: #d4af37; /* Radiant Mu Gold */
+  --primary-hover: #f3e5ab;
+  --primary-rgb: 212, 175, 55;
+  
+  --muted: #94a3b8; /* Slate 400 */
+  --border: #1e293b; /* Slate 800 */
+  
+  --card: #111522; /* Slate 950 variant */
+  --sidebar: #0b0e14;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-sidebar: var(--sidebar);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* =================================================
+   MARKDOWN TABLES (Clean, modern documentation tables)
+   ================================================= */
+article table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  font-size: 0.9rem;
+  scrollbar-width: thin;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--card);
+}
+
+article th {
+  background-color: var(--sidebar);
+  border: 1px solid var(--border);
+  padding: 12px 16px;
+  text-align: left;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  color: var(--primary);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid rgba(var(--primary-rgb), 0.2);
+}
+
+article td {
+  border: 1px solid var(--border);
+  padding: 12px 16px;
+  color: var(--foreground);
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+article tr {
+  transition: background-color 0.15s ease;
+}
+
+article tr:nth-child(even) td {
+  background-color: rgba(var(--primary-rgb), 0.01);
+}
+
+article tr:hover td {
+  background-color: rgba(var(--primary-rgb), 0.03) !important;
+}
+
+/* =================================================
+   INLINE CODE
+   ================================================= */
+article code:not(pre code) {
+  background-color: rgba(var(--primary-rgb), 0.06);
+  color: var(--primary);
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 0.85em;
+  font-weight: 600;
+  border: 1px solid rgba(var(--primary-rgb), 0.12);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* =================================================
+   CODE BLOCKS (Stays dark for code highlighting)
+   ================================================= */
+article pre {
+  background-color: #0d1117; /* High-contrast github dark */
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  padding: 1.25rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dark article pre {
+  border-color: var(--border);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+article pre code {
+  color: #e2e8f0;
+  font-size: 0.85em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* =================================================
+   HEADINGS (Outfit font family - Simple & Clean)
+   ================================================= */
+article h1, article h2, article h3, article h4 {
+  font-family: 'Outfit', sans-serif;
+  color: var(--foreground);
+  font-weight: 700;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+}
+
+article h1 {
+  font-size: 2.25rem;
+  border-bottom: 1.5px solid var(--border);
+  padding-bottom: 0.75rem;
+  margin-top: 0;
+  font-weight: 800;
+  color: var(--foreground);
+}
+
+article h2 {
+  font-size: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+article h3 {
+  font-size: 1.2rem;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+article h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* =================================================
+   PARAGRAPHS & LISTS
+   ================================================= */
+article p {
+  line-height: 1.7;
+  margin: 1.25rem 0;
+  color: var(--foreground);
+  opacity: 0.85;
+}
+
+article ul, article ol {
+  margin: 1.25rem 0;
+  padding-left: 1.75rem;
+}
+
+article li {
+  margin: 0.6rem 0;
+  color: var(--foreground);
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+article ul {
+  list-style-type: none;
+}
+
+/* Elegant left line bullets */
+article ul > li {
+  position: relative;
+  padding-left: 1.1rem;
+}
+
+article ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--primary);
+}
+
+article ol {
+  list-style-type: decimal;
+}
+
+article hr {
+  border: 0;
+  border-top: 1.5px solid var(--border);
+  margin: 2.5rem 0;
+  opacity: 0.6;
+}
+
+/* =================================================
+   BLOCKQUOTES (Premium quotes card design)
+   ================================================= */
+article blockquote {
+  border-left: 4px solid var(--primary);
+  padding: 1rem 1.5rem;
+  margin: 2rem 0;
+  font-style: italic;
+  color: var(--foreground);
+  opacity: 0.9;
+  background: rgba(var(--primary-rgb), 0.02);
+  border-radius: 0 8px 8px 0;
+}
+
+/* =================================================
+   <mark> TAG — GitBook colored text support
+   ================================================= */
+article mark {
+  background-color: transparent;
+  color: inherit;
+  padding: 0;
+  border-radius: 0;
+  font-weight: 600;
+}
+
+article mark[style*="color:red"],
+article mark[style*="color: red"] {
+  color: #e11d48 !important; /* Rose 600 */
+}
+
+article mark[style*="color:orange"],
+article mark[style*="color: orange"] {
+  color: #ea580c !important; /* Orange 600 */
+}
+
+article mark[style*="color:yellow"],
+article mark[style*="color: yellow"] {
+  color: #d97706 !important; /* Amber 600 */
+}
+
+article mark[style*="color:green"],
+article mark[style*="color: green"] {
+  color: #16a34a !important; /* Green 600 */
+}
+
+article mark[style*="color:blue"],
+article mark[style*="color: blue"] {
+  color: #2563eb !important; /* Blue 600 */
+}
+
+.dark article mark[style*="color:red"],
+.dark article mark[style*="color: red"] {
+  color: #f43f5e !important;
+}
+
+.dark article mark[style*="color:orange"],
+.dark article mark[style*="color: orange"] {
+  color: #f97316 !important;
+}
+
+.dark article mark[style*="color:yellow"],
+.dark article mark[style*="color: yellow"] {
+  color: #f59e0b !important;
+}
+
+.dark article mark[style*="color:green"],
+.dark article mark[style*="color: green"] {
+  color: #22c55e !important;
+}
+
+.dark article mark[style*="color:blue"],
+.dark article mark[style*="color: blue"] {
+  color: #3b82f6 !important;
+}
+
+/* =================================================
+   FIGURES & IMAGES
+   ================================================= */
+article figure {
+  margin: 2.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+article figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-style: italic;
+  text-align: center;
+  font-family: 'Outfit', sans-serif;
+}
+
+article img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: all 0.25s ease-out;
+  background: var(--card);
+}
+
+article img:hover {
+  transform: translateY(-2px);
+  border-color: rgba(var(--primary-rgb), 0.3);
+  box-shadow: 0 8px 20px rgba(var(--primary-rgb), 0.08);
+}
+
+/* Image inside a table cell */
+article td figure {
+  margin: 0.5rem 0;
+}
+
+article td img {
+  max-width: 120px;
+  border-radius: 6px;
+}
+
+/* =================================================
+   data-gb-custom-block HINT BLOCKS (Clean Callouts)
+   ================================================= */
+article .hint,
+article [data-gb-custom-block][data-tag="hint"] {
+  display: flex;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-radius: 8px;
+  border-left: 4px solid;
+  line-height: 1.6;
+  font-size: 0.925rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.01);
+}
+
+/* Info style */
+article .hint-info,
+article [data-gb-custom-block][data-style="info"] {
+  border-color: #0284c7;
+  background-color: #f0f9ff;
+  color: #0369a1;
+}
+.dark article .hint-info,
+.dark article [data-gb-custom-block][data-style="info"] {
+  background-color: rgba(14, 165, 233, 0.08);
+  color: #bae6fd;
+}
+
+/* Warning style */
+article .hint-warning,
+article [data-gb-custom-block][data-style="warning"] {
+  border-color: #d97706;
+  background-color: #fffbeb;
+  color: #b45309;
+}
+.dark article .hint-warning,
+.dark article [data-gb-custom-block][data-style="warning"] {
+  background-color: rgba(245, 158, 11, 0.08);
+  color: #fde68a;
+}
+
+/* Success style */
+article .hint-success,
+article [data-gb-custom-block][data-style="success"] {
+  border-color: #16a34a;
+  background-color: #f0fdf4;
+  color: #15803d;
+}
+.dark article .hint-success,
+.dark article [data-gb-custom-block][data-style="success"] {
+  background-color: rgba(34, 197, 94, 0.08);
+  color: #bbf7d0;
+}
+
+/* Danger / Error style */
+article .hint-danger,
+article .hint-error,
+article [data-gb-custom-block][data-style="danger"],
+article [data-gb-custom-block][data-style="error"] {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+  color: #b91c1c;
+}
+.dark article .hint-danger,
+.dark article .hint-error,
+.dark article [data-gb-custom-block][data-style="danger"],
+.dark article [data-gb-custom-block][data-style="error"] {
+  background-color: rgba(239, 68, 68, 0.08);
+  color: #fecaca;
+}
+
+/* Hint block inner paragraphs */
+article .hint p,
+article [data-gb-custom-block] p {
+  margin: 0;
+  color: inherit;
+}
+
+/* =================================================
+   ANCHOR LINKS
+   ================================================= */
+article a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.15s ease;
+  border-bottom: 1px dashed rgba(37, 99, 235, 0.2);
+}
+
+.dark article a {
+  color: #3b82f6;
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+article a:hover {
+  color: #1d4ed8;
+  border-bottom-style: solid;
+  border-color: currentColor;
+}
+
+.dark article a:hover {
+  color: #60a5fa;
+}
+
+/* =================================================
+   STRONG / BOLD text
+   ================================================= */
+article strong {
+  color: var(--foreground);
+  font-weight: 700;
+}
+
+/* =================================================
+   SIDEBAR & ACCORDION MENU WITH PERSONALITY (Unified Sleek List)
+   ================================================= */
+.sidebar-group-card {
+  transition: all 0.2s ease-out;
+  border-bottom: 1px solid rgba(156, 114, 23, 0.05);
+}
+
+.sidebar-group-card.active-group {
+  background-color: rgba(var(--primary-rgb), 0.02);
+}
+
+.sidebar-link-item {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.15s ease-out;
+  border-left: 2px solid transparent;
+}
+
+.sidebar-link-item.active-link {
+  color: var(--primary);
+  font-weight: 700;
+  border-left-color: var(--primary);
+  background-color: rgba(var(--primary-rgb), 0.06);
+  padding-left: 14px !important;
+}
+
+.sidebar-link-item:hover:not(.active-link) {
+  padding-left: 12px !important;
+  color: var(--foreground);
+  background-color: rgba(var(--primary-rgb), 0.02);
+}
+
+/* Interactive Accordion Panel */
+.sidebar-panel-transition {
+  transition: grid-template-rows 0.2s ease-out, 
+              opacity 0.2s ease-out;
+}
+
+/* =================================================
+   GLOBAL TRANSITIONS & EFFECT MODULES
+   ================================================= */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }

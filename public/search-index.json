@@ -1,0 +1,758 @@
+[
+  {
+    "title": "📚 Inicio - Info Servidor",
+    "path": "/server-information",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "📚 INFORMACIÓN DEL SERVIDOR Sistema de escenario 🔥 Guía de habilidades combinadas Sistema de logros Información principal Restablecer información Información de reinicio maestro Pase de batalla Información VIP • Saldo PvP Guía de publicidad del servidor: Ayúdanos a hacer crecer nuestra comunidad haciendo correr la voz sobre nuestro servidor"
+  },
+  {
+    "title": "Sistema de Etapas (Stages)",
+    "path": "/server-information/stage-system",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "Sistema de escenario Estado: Activo \\ Detalles: La rueda de la suerte está deshabilitada hasta el primer asedio al castillo. ⚔️ Etapas de asedio al castillo 🏰 Etapa 1: Primera victoria en el asedio al castillo Desbloquea: Rueda de la suerte n.° 1 Recompensa del gremio ganador: 🎁 30,000 WCoin + 300,000 Ruud (compartido para todos los miembros) Recompensa del gremio perdedor: 🎁 15,000 WCoin + 150,000 Ruud (compartido para todos los miembros) Notas: First Siege define el gremio dominante de la temporada. 🏰 Etapa 2: Victoria en el segundo asedio al castillo Desbloquea: Rueda de la suerte n.º 2 Recompensa del gremio ganador: 🎁 50,000 WCoin + 500,000 Ruud (compartido) Recompensa del gremio perdedor: 🎁 25,000 WCoin + 250,000 Ruud (compartido) 🏰 Etapa 3: Victoria en el tercer asedio al castillo Desbloquea: Rueda de la suerte n.º 3 Recompensa del gremio ganador: 🎁 100 000 WCoin + 1 000 000 Ruud (compartido) Recompensa del gremio perdedor: 🎁 50,000 WCoin + 500,000 Ruud (compartido) 🏰 Etapa 4: Victoria del cuarto asedio al castillo Desbloquea: Rueda de la suerte n.º 4 Recompensa del gremio ganador: 🎁 150,000 WCoin + 1,500,000 Ruud (compartido) Recompensa del gremio perdedor: 🎁 75 000 WCoin + 750 000 Ruud (compartido) 🏰 Etapa 5: Victoria en el quinto asedio al castillo Desbloquea: Rueda de la suerte n.º 5 Recompensa del gremio ganador: 🎁 200 000 WCoin + 2 000 000 Ruud (compartido) Recompensa del gremio perdedor: 🎁 100 000 WCoin + 1 000 000 Ruud (compartido) 🏰 Etapa 6: Victoria en el asedio del castillo Desbloquea: Rueda de la suerte n.º 6 Recompensa del gremio ganador: 🎁 300,000 WCoin + 3,000,000 Ruud (compartido) Recompensa del gremio perdedor: 🎁 150 000 WCoin + 1 500 000 Ruud (compartido) 🏰 Etapa 7: Victoria en el asedio del castillo Recompensa del gremio ganador: 🎁 400,000 WCoin + 4,000,000 Ruud (compartido) Recompensa del gremio perdedor: 🎁 200 000 WCoin + 2 000 000 Ruud (compartido) 🏰 Etapa 8: Victoria en el asedio del castillo Recompensa del gremio ganador: 🎁 500,000 WCoin + 5,000,000 Ruud (compartido) Recompensa del gremio perdedor: 🎁 250,000 WCoin + 2,500,000 Ruud (compartido)"
+  },
+  {
+    "title": "🔥 Guía de Combos",
+    "path": "/server-information/combo-skills-guide",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "🔥 Guía de habilidades combinadas Tabla de habilidades combinadas Clase Nombre del combo Habilidades Usado DW (Dark Wizard) Hielo Combo Hielo → Decadencia → Hielo Tormenta DK (Dark Knight) Ciclón Combo Ciclón → Tajo giratorio → Muerte Puñalada FE (Fairy Elf) Combo de lluvia de flechas Triple Disparo → Flecha de hielo → Multidisparo SU (Summoner) Combo de drenaje pluvial Drenaje Vida → Cadena de relámpagos → Tormenta roja MG (Magic Gladiator) Combo de barra múltiple Power Slash → Blood Attack → Llama Golpe Hielo → Blood Attack → Golpe de llama o Corte de poder → Blood Attack → Corte giratorio Hielo → Blood Attack → Twisting Slash RF (Rage Fighter) Roar Drive Combo Transmisión por cadena → Lado oscuro → Dragón Rugido DL (Dark Lord) Infierno Combo Grito de fuego → Diseier caótico → Fuego Ráfaga 📝 Notas El tiempo del combo no es el mismo para cada personaje/clase . Diferentes clases (e incluso configuraciones con diferentes velocidades de ataque/lanzamiento, animaciones y latencia) pueden tener ventanas de combo ligeramente diferentes , por lo que una secuencia que se siente \"fácil\" para un personaje puede necesitar una entrada más rápida para otro. Cada clase tiene una secuencia única que refleja sus fortalezas elementales o basadas en armas. Algunos nombres de combos anteriores son etiquetas personalizadas para una mayor claridad y facilidad de memorización."
+  },
+  {
+    "title": "Sistema de Logros",
+    "path": "/server-information/achievement-system",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "Sistema de logros ¿Cómo acceder a los logros? Pulsa la tecla U y selecciona Logros . Se abrirá una ventana que muestra diferentes categorías de logros.\\ \\ Puedes restablecer los puntos de logros con el comando: /resetach (el comando cuesta 15 000 WC) ⚙️ Guía del sistema de bonificación Aprende cómo funciona cada bonificación y cuánto poder obtienes a medida que subes de nivel.\\ Todos los efectos se aplican globalmente a tu personaje y son permanentes una vez actualizados. 🩸 Aumentar HP Efecto: Aumenta tu vida total (HP). Por nivel: +1000 HP Máx. (10/10): +10.000 CV 🧩 Ejemplo: Un personaje con 10,000 HP gana hasta 20,000 HP en el nivel máximo. 📘 Aumentar la tasa de experiencia Efecto: Aumenta la EXP obtenida de los monstruos. Por nivel: +5% EXP Máx. (5/5): +25 % de ganancia de EXP 💡 Perfecto para subir de nivel más rápido durante reinicios o reinicios maestros. 🛡️ Aumentar la defensa base Efecto: Aumenta tu estadística de defensa base. Por nivel: +10 Defensa Máx. (5/5): +50 Defensa ⚔️ Te hace más resistente a todos los ataques entrantes. 🔮 Aumentar la tasa de reflejo de daño total Efecto: Refleja el daño recibido completo al atacante. Por nivel: +1% de probabilidad Máx. (5/5): +5% de probabilidad 💥 Cada golpe tiene la posibilidad de devolver el daño total a tu enemigo. 💥 Aumentar la tasa de daño crítico Efecto: Aumenta tu probabilidad de golpe crítico. Por nivel: +1% Máx. (5/5): +5% Tasa crítica 🎯 Los golpes críticos causan un 200 % de daño. ✨ Aumentar la excelente tasa de daño Efecto: Aumenta tu excelente probabilidad de acertar. Por nivel: +1% Máx. (5/5): +5% Tarifa Excelente 💎 Los golpes excelentes causan un 120 % de daño y pueden acumularse con bonificaciones críticas. 🔥 Aumentar el doble de daño Efecto: Posibilidad de causar el doble de daño. Por nivel: +1% Máx. (5/5): +5% de probabilidad 💫 Aumenta el daño triple Efecto: Posibilidad de causar el triple de daño. Por nivel: +1% Máx. (5/5): +5% de probabilidad 💍 Aumentar la tasa de defensa por ignorar Efecto: Posibilidad de ignorar completamente la defensa del objetivo. Por nivel: +1% Máx. (5/5): +5% de probabilidad 🗡️ Gran sinergia con alta velocidad de ataque o habilidades de múltiples golpes. 🛡️ Bonificaciones de Resistencia | 🧱 Bono | 🧩 Efecto | ⚙️ Por nivel | 🔝 Máximo (5/5) | | | | | | | Resistir daños críticos | Reduce la posibilidad de recibir golpes críticos | 2% | 10% | | Resiste daños excelentes | Reduce la posibilidad de recibir excelentes golpes | 2% | 10% | | Resistir el doble daño | Reduce la posibilidad de recibir el doble de daño | 2% | 10% | | Resistir el triple daño | Reduce la posibilidad de recibir el triple de daño | 2% | 10% | | Resistir Ignorar Defensa | Reduce la posibilidad de que se ignore la defensa | 2% | 10% | | Resistir la tasa de aturdimiento | Reduce la posibilidad de quedar aturdido | 2% | 10% | 🛡️ Apilarlos puede aumentar significativamente tu capacidad de supervivencia contra ráfagas PvP. ⚔️ Bonos de durabilidad y recuperación| 🧱 Bono | 🧩 Efecto | ⚙️ Por nivel | 🔝 Máximo (5/5) | | | | | | | Aumentar la tasa de durabilidad del arma | Ralentiza la pérdida de durabilidad del arma | +1% | +5% | | Aumentar la tasa de durabilidad de la armadura | Retarda la pérdida de durabilidad de la armadura | +1% | +5% | | Aumentar la tasa de durabilidad del guardián | Aumenta la durabilidad de la montura/mascota (por ejemplo, Fenrir) | +1% | +5% | | Aumentar la tasa de restauración total de HP de la ofensa | Posibilidad de restaurar completamente HP en ataque | +1% | +5% | | Aumentar la tasa de restauración completa de HP de defensa | Posibilidad de restaurar completamente HP cuando es golpeado | +1% | +5% | 📊 Resumen | Categoría | Bonos | Beneficio máximo | | | | | | Supervivencia | +10,000 HP / +50 DEF / +5% Reflejo | — | | Producción de daños | +5% crítico / +5% excepcional / +5% doble / +5% triple / +5% ignorar defensa | — | | Resistencias | 10% a todos los tipos de golpes especiales entrantes | — | | Durabilidad | +5% menos desgaste del equipo | — | | Recuperación | +5% de probabilidad de restaurar completamente HP | — |"
+  },
+  {
+    "title": "Información Principal",
+    "path": "/server-information/main-information",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "Información principal INFORMACIÓN DEL SERVIDOR: ✅ Temporada 6 Episodio 21 (Progresivo con Misiones)\\ ✅ Experiencia dinámica 1000x a 100x\\ ✅ Servidor compatible con Free2Play\\ ✅ Gráficos HD\\ ✅ Europa anfitriona Francia \\ ✅ Nivel máximo: 400\\ ✅ Nivel máximo de maestría: 400 \\ ✅ Restablecimiento máximo: 50 \\ ✅ Restablecimiento automático: SÍ\\ ✅ Reinicios maestros máximos: 100 \\ ✅ Estadísticas máximas: 65000\\ ✅ Cliente máximo: 2 CARACTERÍSTICAS: 🔥 Sistema Pentagrama \\ 🔥 Artefactos \\ 🔥 Artesanía con núcleo de ala ✅ Nuevos artículos hasta la temporada 21\\ ✅ Recompensas diarias\\ ✅ Pase de batalla\\ ✅ Invasiones de jefes\\ ✅ Puntos calientes\\ ✅ Nuevos jefes\\ ✅ Mini Jefes\\ ✅ Puntos calientes personalizados\\ ✅ Sistema de Búsqueda de Partidos (U letra)\\ ✅ Eventos en el juego/Temporizador de invasión (H Letra)\\ ✅ Tienda de búsqueda automática (U letra)\\ ✅ Menú de opciones avanzadas del juego\\ ✅ Banco de Artículos (J Letra)\\ ✅ Anti lag F7\\ ✅ Cámara 3D F10 F11\\ ✅ Fuera de nivel (OffHelper)\\ ✅ Reconexión automática\\ ✅ Sistemas elementales/pendientes/banderas\\ ✅ Muun con nuevos espacios de inventario\\ ✅ Rueda de la suerte\\ ✅Mascotas Muun\\ ✅ Monte Mascotas\\ ✅ Múltiples bóvedas/almacenes (10/10)\\ ✅ Clasificación de Castle Siege en tiempo real (sistema de puntos)\\ ✅ ¡Y más características únicas! 🔥 EVENTOS: ✅ Guerra Arka\\ ✅ Jefe mundial e invasiones\\ ✅ Protector de Aqueronte\\ ✅ Evento de batalla contra jefes\\ ✅ Eventos de misión 4 y 5 \\ ✅ Pouch of Blessing/Lunar Rabbit/Invasión de llamas de fuego\\ ✅ Invasión de caballos/monos/cabras/duendes\\ ✅ Invasión de monstruos de élite\\ ✅ Invasión de pollos\\ ✅ Invasión del jefe Lord Ferea\\ ✅ Core Magriffy Invasión\\ ✅ Lord Silvester Invasión\\ ✅ Nix Invasión\\ ✅ God of Darkness Invasión\\ ✅ Invasión de esqueletos\\ ✅ Invasión Dorada\\ ✅ Invasión del Dragón Rojo\\ ✅ White Wizard Invasión\\ ✅ ¡Y más Eventos únicos! 🔥"
+  },
+  {
+    "title": "Información de Resets",
+    "path": "/server-information/reset-information",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "Restablecer información Guía de restablecimiento de caracteres del servidor MU global Restablecer tu personaje en nuestro servidor MU global es un proceso vital para mejorar tu juego. A continuación se muestra una guía detallada sobre cómo realizar restablecimientos según su tipo de cuenta y preferencias de restablecimiento. Restablecer requisitos Cuentas no VIP : reinicio disponible en Nivel 400 . Cuentas VIP : reinicio disponible en Nivel 390 + 10 wCoins recompensa cada reinicio Restablecer comandos 1. Restablecimiento estándar Comando : /reset Restablece las estadísticas de tu personaje a las predeterminadas. Otorga 400 puntos de estadísticas adicionales por reasignación. Ejemplo: Simplemente escriba /reset en el chat. 2. Restablecimiento automático con asignación de estadísticas personalizadas Comando : /reset auto Automatiza el proceso de reinicio mientras asigna puntos de estadísticas según sus preferencias. Parámetros explicados : : Fuerza : Agilidad : Vitalidad : Energía : Comando (Dark Lord caracteres solamente) Ejemplo: /reset auto 32000 32000 32000 32000 32000 (asigna valores máximos a todas las estadísticas). 3. Restablecer en el lugar Comando : /reset auto Restablece tu personaje sin necesidad de teletransportarte de regreso a la ciudad. Perfecto para juegos ininterrumpidos y sesiones de entrenamiento. Restablecer Zen Tabla de costos El costo de restablecer tu personaje aumenta a medida que avanzas. Consulte la siguiente tabla para obtener más detalles: | Restablece | Zen Obligatorio | | | | | 0 5 | 3.000.000 Zen | | 5 10 | 5.000.000 Zen | | 10 15 | 10.000.000 Zen | | 16 20 | 20.000.000 Zen | | 21 25 | 30.000.000 Zen | | 26 30 | 50.000.000 Zen | | 31 35 | 60.000.000 Zen | | 36 40 | 70.000.000 Zen | | 41 45 | 80.000.000 Zen | | 46 50 | 100.000.000 Zen | Consejos para un reinicio eficiente 1. Planifique sus estadísticas : use el comando de reinicio automático para garantizar una asignación consistente de puntos de estadísticas. 2. Actualice a VIP : reinicie antes en el nivel 390, ahorrando tiempo y esfuerzo. 3. Granja Zen : asegúrese de tener suficiente Zen antes de reiniciar, especialmente en niveles más altos. Para obtener más ayuda, no dude en comunicarse con nuestro equipo de soporte o consultar nuestro servidor Discord. Disfruta de la rutina y domina el campo de batalla en Global MU Server !"
+  },
+  {
+    "title": "Info de Master Resets",
+    "path": "/server-information/master-reset-information",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "Información de reinicio maestro 🧩 Sistema de reinicio maestro Master Reset (MR) es la etapa avanzada de progresión del personaje. Permite a los jugadores reiniciar después de alcanzar el nivel 400 con 50 reinicios normales , otorgando bonificaciones permanentes y desbloqueando un crecimiento de nivel superior. ⚔️ Requisitos de reinicio maestro | Requisito | Detalles | | | | | Reinicios normales mínimos | 50 | | Nivel máximo | 400 | | Zen Obligatorio | 1.000.000.000 Zen | | Comando | /mreset o haz clic en el botón Reinicio maestro en el juego | | Ubicación | Después del reinicio, el personaje regresa al pueblo de Lorencia | 🎁 Recompensas de reinicio maestro | Reinicio maestro | wCoins | Puntos de caza | Ruud | HP (Vida) | | : : | : : | : : | : : | : : | | 1 | 1000 | 1000 | 5000 | 500 | | 2 | 1000 | 1000 | 5000 | 500 | | 3 | 1000 | 1000 | 5000 | 500 | | 4 | 1000 | 1000 | 5000 | 500 | | 5 | 1000 | 1000 | 5000 | 500 | | ... | ... | ... | ... | ... | | 300 | 1000 | 1000 | 5000 | 500 | Notas: Las recompensas se otorgan cada reinicio maestro . wCoins se puede utilizar para X Shop/Buffs . Los puntos de caza y Ruud contribuyen a los sistemas de progresión a largo plazo . La bonificación HP (Vida) aumenta la durabilidad del personaje con cada MR. 🧮 Reinicio maestro Zen y progresión de estadísticas | Mín. SEÑOR | Máx. SEÑOR | Máx. Nivel | Zen Obligatorio | Puntos de estadísticas de bonificación | Zen Caja requerida | | : : | : : | : : | : : | : : | : : | | 0 | 100 | 400 | 1 000 000 000 | 1000 | | 🧭 Resumen Zen Costo: Siempre 1B Zen por MR Estadísticas de bonificación: +1000 por cada MR hasta 100 Recompensas por MR: +1000 wCoins, +1000 puntos de caza, +5000 Ruud, +500 HP Desbloquea recompensas del Pase de Batalla por conteo de MR. Este sistema garantiza una progresión equilibrada a largo plazo mientras mantiene su filosofía económica de jugar para ganar ."
+  },
+  {
+    "title": "Pase de Batalla",
+    "path": "/server-information/battle-pass",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "Pase de batalla 🏆 Pase de batalla El Pase de batalla en Global.MuOnline recompensa a los jugadores por su progresión a largo plazo a través de Master Resets (MR) .\\ Cada nivel se desbloquea automáticamente en un hito y contiene materiales, mascotas, joyas, reliquias y monedas premium únicos. 📘 Descripción general | Característica | Descripción | | | | | 🔢 Niveles | 10 | | 🧱 Tipo de progresión | Basado en reinicio maestro | | 🎁 Recompensas por nivel | 8 artículos o monedas | | 💎 Tipos de recompensa | Joyas, Mascotas, Entradas, Cristales, wCoins, Ruud | | 🧭 Desbloquear | Automático cuando se alcanza el hito de MR | | 🏅 Reclamar | Interfaz de usuario del Pase de batalla en el juego | 🧩 Requisitos de desbloqueo | Nivel | Se requiere reinicio maestro | | | | | Nivel 1 | 10 SEÑOR | | Nivel 2 | 20 SEÑOR | | Nivel 3 | 30 SEÑOR | | Nivel 4 | 40 SEÑOR | | Nivel 5 | 50 SEÑOR | | Nivel 6 | 60 SEÑOR | | Nivel 7 | 70 SEÑOR | | Nivel 8 | 80 SEÑOR | | Nivel 9 | 90 SEÑOR | | Nivel 10 | 100 SEÑOR | > 💡 Cada nivel se desbloquea automáticamente cuando se alcanza el MR requerido. 🧱 10 MR (Índice 0) | Recompensa | Cantidad | | | | | Jewel of Bless | 30 | | Jewel of Soul | 30 | | Jewel of Life | 30 || Jewel of Chaos | 30 | | Jewel of Creation | 30 | | Jewel of Harmony | 30 | | 🦄 Mascota Unicornio | — (2 días) | | 😈 Mascota demonio | — (2 días) | 🐼 20 MR (Índice 1) | Recompensa | Cantidad | | | | | 🐼 Mascota Panda | — (2 días) | | 💍 Anillo Panda | — (2 días) | | 🦄 Mascota Unicornio | — (2 días) | | 🎫 Entrada al Castillo de Sangre | 5 | | 🎫 Entrada Plaza del Diablo | 5 | | 🎫 Entrada Kalima | 5 | | 🔥 Pluma de Cóndor | 1 | | 🔥 Llama Cóndor | 1 | 🧙 30 MR (Índice 2) | Recompensa | Cantidad | | | | | Llama Garuda | 1 | | Pluma de Garuda | 1 | | Piedra espiritual mayor | 3 | | Alma de héroe antiguo | 1 | | Joya de Nivel | 3 | | Jewel of Luck | 3 | | Jewel of Excellent | 3 | | Joya de Pleno | 3 | 💰 40 MR (Índice 3) | Recompensa | Cantidad | | | | | Fragmento de la Resurrección | 5 | | Piedra espiritual mayor | 5 | | Boleto de tierra agrícola | 2 | | Sello del Escudo Fantasmal | 1 | 🔮 50 MR (Índice 4) | Recompensa | Cantidad | | | | | Piedra espiritual mayor | 5 | | 💸 Zen Caja (1 B) | 5 | | Joya de Nivel | 5 | | Jewel of Luck | 5 | | Jewel of Excellent | 5 | | Joya de Pleno | 5 | | 💎 wCoins | 20.000 | | ⚙️ Ruud | 1.000.000 | ⚔️ 60 MR (Índice 5) | Recompensa | Cantidad || | | | Fragmento de mitril | 5 | | Runa elemental | 30 | | Emblema del pentagrama | 1 | | Joya de Nivel | 10 | | Jewel of Luck | 10 | | Jewel of Excellent | 10 | | Joya de Pleno | 10 | | 💎 wCoins | 30.000 | 🔥 70 MR (Índice 6) | Recompensa | Cantidad | | | | | Sello de Shining Tail | 1 | | 💸 Zen Caja (1 B) | 10 | | Piedra espiritual mayor | 10 | | Boleto de batalla de jefe | 1 | | Joya de Nivel | 15 | | Jewel of Luck | 15 | | Jewel of Excellent | 15 | | Joya de Pleno | 15 | 💎 80 MR (Índice 7) | Recompensa | Cantidad | | | | | 💸 Zen Caja (1 B) | 15 | | Runa elemental | 30 | | Joya de Pleno | 15 | | Reliquia del 5ta ala | 1 | | Pluma de Uriel | 100 | | 💎 wCoins | 50.000 | | ⚙️ Ruud | 2.000.000 | 💎 90 MR (Índice 8) | Recompensa | Cantidad | | | | | Jewel of Life | 255 | | Runa elemental | 30 | | Runa elemental | 30 | | Fragmento de artefacto de araña 1 | 100 | | Fragmento de artefacto de araña 2 | 100 | | Fragmento de artefacto de araña 3 | 100 | | Fragmento de artefacto de araña 4 | 100 | | Fragmento de artefacto de araña 5 | 100 | 💎 100 MR (Índice 9) | Recompensa | Cantidad | | | | | Jewel of Bless | 255 | | Jewel of Soul | 255 | | Joya de Nivel | 20 | | Jewel of Luck | 20 | | Jewel of Excellent | 20 || Joya de Pleno | 20 | | 💎 wCoins | 60.000 | | ⚙️ Ruud | 3.000.000 | 💡 Notas > Las recompensas están vinculadas al personaje y se pueden reclamar una vez por reinicio maestro. > Algunas mascotas y anillos tienen tiempo limitado . > wCoins se utilizan en X Shop . > Ruud es para actualizaciones de artesanía, engarce y dominio ."
+  },
+  {
+    "title": "Información VIP",
+    "path": "/server-information/vip-information",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "Información VIP En Global MU Online , el sistema VIP ofrece beneficios mejorados para los jugadores que optan por membresías VIP Silver u Gold. A continuación se muestra un desglose de los niveles VIP y las ventajas que ofrecemos en comparación con el nivel gratuito: Niveles VIP: Gratis, Plata, Oro Característica Gratis PLACEHO LDER 11 Plata Oro PLACEHOLDER 1 8 Experiencia 1000% PLACEHOLDER 25 1250% 1500% Apagado ataque Experiencia 1000% 1250% PLACEHOLDER 38 1500% Auto Reiniciar Experiencia 1000% 1250% PLACEHOLDER 50 1500% Apagado Uso del asistente 12 Horas 24 Horas 24 Horas Fuera de selección de ayudante Artículos NO NO PLACEHOLDER 74 YES Restablecer Recompensa WCoin NO 5 WC 10 WC Restablecer Nivel 400 390 PLACEHOLDER 99 390 Acceso a vip Arena NO YES PLACEHOLDER 110 YES Maestro Experiencia 10% 15% PLACEHOLDER 12 2 15% Maestro monstruo Nivel 90 90 PLACEHOLDER 134 90 Artículo soltar Tasa 50% 50% PLACEHOLDER 146 50% Dinero soltar Tasa 30% 30% PLACEHOLDER 158 40% Sangre Entradas máximas de Castle 3 por día 4 por día 5 por día Devil Square Entradas máximas 3 por día 4 por día 5 por día Entradas máximas del Guardián Imperial 2 por día 3 por día 4 por día Doppelganger Max Entradas 2 por día 3 por día 4 por día Boleto de la Plaza del Diablo Creación 80% Base + 5% Base + 5% Entrada al Castillo de Sangre Creación 80% Base + 5% Base + 5% Entrada al Templo de la Ilusión Creación 75% Base + 5% Base + 5% Joya del alma 65% + 25% artículo con suerte opción Base + 5% + 25% artículo con suerte opción Base + 5% + 25% artículo con suerte opción Joya de la vida 65% + 25% artículo con suerte opción Base + 5% + 25% artículo con suerte opción Base + 5% + 25% artículo con suerte opción Joya de Armonía 65% Base + 5% Base + 5% Refinación Piedra 75% Base + 5% Base + 5% + 10 artículos en Chaos Machine 60% +25% Suerte Base + 5% Base + 5% + 11 objetos en Chaos Machine 50% +25% Suerte Base + 5% Base + 5% + 12 objetos en Chaos Machine 40% +25% Suerte Base + 5% Base + 5% + 13 objetos en Chaos Machine 30% +25% Suerte Base + 5% Base + 5% + 14 objetos en Chaos Machine 25% +25% Suerte Base Base + 5% Base+ 5% + 15 objetos en Chaos Machine 20% +25% Suerte Base Base + 5% Base + 5% Joya de Suerte 100% 100% PLACEHOLDER 374 100% Joya de Excelente 100% 100% PLACEHOLDER 38 6 100% Joya de Nivel 10% 10% PLACEHOLDER 398 10% Joya de Completo 10% 10% PLACEHOLDER 410 10% 1er Creación de alas 90% Base + 5% Base + 5% 2das alas Creación 80% Base + 5% Base + 5% 3.ª alas Creación 80% Base + 5% Base + 5% 4ta Alas Creación 40% 40% PLACEHOLDER 45 8 40% 5to alas Creación 34% 34% PLACEHOLDER 47 0 34% 5to Alas centrales Creación 20% 20% PLACEHOLDER 482 20% Pluma del Éxito del Cóndor 70% Base + 5% Base + 5% PK Borrar Costo 100kk 50kk PLACEHOLDER 506 50kk Restablecer Estadísticas normales Costo 250kk 50kk PLACEHOLDER 518 50kk Restablecer Estadísticas del árbol maestro Costo 250kk 50kk PLACEHOLDER 530 50kk En línea Recompensa 60min 2 WC, 10 HP, 100 Ruud 4 WC, 30 HP, 300 Ruud 5 WC, 40 HP, 400 Ruud Ware Bóvedas 2 5 PLAC EHOLDER 554 10 Aspectos destacados de los beneficios VIP Plata y Oro 1. Aumento de la ganancia de experiencia : los niveles Plata y Oro otorgan un aumento de experiencia adicional del 500 % en comparación con el nivel Gratis, lo que acelera significativamente la subida de nivel. 2. Comodidad sin conexión : los miembros VIP Silver y Gold disfrutan de funciones de ayuda y ataque sin conexión las 24 horas, lo que les permite progresar incluso cuando no juegan activamente. 3. WCoin Recompensas por reinicios : reciba una bonificación WCoin por cada reinicio (5 para Plata, 10 para Oro). 4. Acceso VIP exclusivo a la arena : Tanto los VIP Plata como Oro obtienen acceso a áreas especializadas para cultivar y subir de nivel de manera eficiente. 5. Tasas de éxito mejoradas : Las tasas de éxito en la creación de joyas, máquinas del caos y alas aumentan en un 5 % en comparación con las tasas base. 6. Costos más bajos : Los VIP Plata y Oro disfrutan de costos reducidos para borrar el estado PK y restablecer las estadísticas. 7. Tierra agrícola: Los VIP Plata y Oro disfrutan de mayores tasas de obtención de Sentencia Dorada , equipo Uriel y joyas personalizadas . Elegir el nivel VIP adecuado Nivel gratuito : ideal para jugadores ocasionales o principiantes. Funcionalidad básica sin coste. Silver VIP : Ofrece un buen equilibrio de beneficios con una inversión razonable. Ideal para jugadores semiactivos. Gold VIP : Diseñado para jugadores dedicados que desean maximizar la eficiencia y el éxito en la creación, nivelación y reinicio. El estado VIP en Global MU Online puede mejorar enormemente tu experiencia de juego, permitiendo una progresión más rápida, un mayor éxito en la elaboración y acceso a funciones exclusivas. Considere su estilo de juego y sus objetivos al decidir si invertir en Silver u Gold VIP."
+  },
+  {
+    "title": "• Balance de PVP",
+    "path": "/server-information/pvp-balance",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "• Saldo PvP Hemos completado el equilibrio PvP en Global MU para garantizar un juego justo para todos los jugadores. Mira nuestros videos para ver cómo se desempeña cada clase en JcJ, incluidas actualizaciones sobre el equilibrio de mascotas. Saldo de mascotas personalizado Saldo PvP Parte 1 Saldo PvP Parte 2 Saldo PvP Parte 3"
+  },
+  {
+    "title": "Guía de Publicidad del Servidor",
+    "path": "/server-information/server-advertising-guide",
+    "group": "📚 INFORMACIÓN DEL SERVIDOR",
+    "content": "Guía de publicidad del servidor ¡Bienvenido a la Guía de publicidad en línea de MU ! Ayúdanos a hacer crecer nuestra comunidad haciendo correr la voz sobre nuestro servidor. Siga los pasos a continuación para participar, ganar recompensas y hacer que nuestro servidor prospere. 1. Introducción ¿Por qué anunciarse? La publicidad nos ayuda a atraer nuevos jugadores, garantizando una experiencia de juego más vibrante y emocionante. Al promocionar el servidor, contribuyes a su crecimiento y éxito mientras ganas recompensas exclusivas. ¿Qué hay para ti? Gana recompensas en el juego por cada anuncio verificado. Muestre su dedicación y conviértase en un miembro valioso de la comunidad. 2. Cómo hacer publicidad 2.1 Dónde anunciarse Puede promocionar el servidor en las siguientes plataformas: 1. Foros Publicar en hilos existentes relacionados con el servidor Global MuOnline. Crear nuevos hilos presentando nuestro servidor (si está permitido). 2. Facebook Comparta publicaciones sobre nuestro servidor en su línea de tiempo o grupos. Deje comentarios en publicaciones relevantes relacionadas con MU Online sobre nuestro servidor Global MuOnline. 3. Otras plataformas Youtube (crea vídeos o deja comentarios). Comunidades de Discord (sigue las reglas del servidor en el que estás publicando). 2.2 Qué incluir en su anuncio Asegúrese de que sus publicaciones incluyan lo siguiente: El nombre del servidor: Global.MuOnline.io Características clave del servidor: Temporada 6 Episodio 19 (Progresivo) Servidor compatible con Free2Play PAQUETE de inicio/REGALOS disponibles Jugadores activos Jugabilidad equilibrada Enlace al sitio web del servidor: Enlace de discordia: Plantilla de anuncio de muestra: texto sin formato 🔥 ¡Descubra la experiencia definitiva de Global.MuOnline! 🔥 🌟Global.MuOnline.io 🌟 🎮 Características: Temporada 6 Episodio 19 (Progresivo) Servidor compatible con Free2Play PAQUETE de inicio/REGALOS disponibles Jugadores activos Juego fluido Funciones anti lag Sistema de logros Mercado en el juego Compra/Venta de artículos Toneladas de invasiones/jefes 🔗 Únase ahora: https://global.muonline.io 👥 Conéctate con nosotros en Discord: https://discord.gg/SSYuwtVyfq Puedes añadir más información de nuestras guías, vídeos etc. ¡Cuanta más información mejores resultados tendremos! 2.3 Promocionar temas existentes Para facilitar aún más la publicidad, ya hemos creado algunos hilos en foros populares. Todo lo que necesitas hacer es apoyar estos hilos respondiendo o interactuando con ellos. Así es como puedes ayudar: Paso 1: Visita los hilos A continuación se muestran enlaces a los hilos que hemos publicado sobre nuestro servidor. Haga clic en los enlaces para visitarlos: Foro 1 : SuperGames.lt Foro 2 : Elitepvpers.com Foro 3 : Ragezone.com Foro 4: Darksteam.net Foro 5: MPCforum.pl Paso 2: Responder al hilo Esto es lo que puede hacer para interactuar con los hilos: Agrega un comentario positivo : comparte tu experiencia con el servidor o lo que te gusta de él. Responder preguntas : ayuda a los nuevos jugadores en el hilo respondiendo sus consultas. Compartir actualizaciones : mencione eventos, actualizaciones o características recientes sobre el servidor. Ejemplo de respuesta de muestra: texto sin formato He estado jugando en Global.MuOnline durante algunas semanas y ¡es increíble! Los eventos son emocionantes, la comunidad es amigable y las características personalizadas la hacen única. Recomiendo encarecidamente a todos que se unan. Nota: sea creativo, es solo un ejemplo anterior, cree su propia reseña. Paso 3: compartir pruebas en Discord Una vez que hayas publicado en el hilo, toma una captura de pantalla o copia el enlace a tu comentario y compártelo en el canal advertising en nuestro Discord. ¿Por qué promocionar temas existentes? Generar visibilidad : Impulsar la participación en los hilos existentes ayuda a que nuestro servidor permanezca en la parte superior de las listas del foro. Atraer nuevos jugadores : los hilos activos atraen más atención de jugadores potenciales. Gane recompensas : recibirá recompensas por cada respuesta o publicación verificada en estos hilos. 3. Envío de pruebas y recompensas 3.1 Presentación de pruebas 1. Tome una captura de pantalla o copie el enlace a su anuncio. 2. Vaya a nuestro servidor de Discord y navegue hasta el canal advertising . 3. Envíe su prueba en el siguiente formato: Plataforma : \\[Foro/Facebook/Otro] Enlace y captura de pantalla : \\[Adjunte su prueba] Fecha de publicación : \\[MM/DD/AAAA] Incluye el nombre de tu personaje. 3.2 Sistema de recompensas Tabla de recompensas | Acción | Recompensa | Frecuencia | | | | | | Publicar en un hilo de foro existente | 2000 WC \\| 30.000 Ruud | Por publicación (verificado) | | Crear un nuevo hilo en el foro | 10,000 WC \\| 50.000 Ruud | Por hilo (verificado) | | Publicar en Facebook o compartir en grupo | 1.000 WC \\| 10,000 Ruud | Por publicación (verificado) | | Comentario de Facebook | 500 WC \\| 5,000 Ruud | Por comentario || Otras plataformas (YouTube, Discord) | Recompensas personalizadas\\ | Caso por caso | > \\ Las recompensas personalizadas dependen del impacto de la plataforma y de la calidad de la publicidad. Comuníquese con un administrador para obtener aprobación antes de publicar. Notas: Publicaciones duplicadas : publicar el mismo contenido repetidamente en una plataforma no será recompensado. La calidad importa : solo las publicaciones significativas e impactantes calificarán para recibir recompensas. Tiempo de verificación : las recompensas se emitirán después de la verificación del administrador, lo que puede demorar hasta 48 horas. 4. Reglas y pautas 1. Asegúrese de que sus publicaciones cumplan con las reglas de la plataforma en la que publica. 2. Evite enviar spam o publicar en exceso, ya que esto puede dañar nuestra reputación. 3. Respetar a otras comunidades y a sus miembros. 4. No tergiverses nuestro servidor de ninguna manera. 5. Consejos para una publicidad eficaz Utilice imágenes llamativas o capturas de pantalla del juego. Resalte lo que hace que nuestro servidor sea único (características, eventos, comunidad). Interactúa con personas que comentan tus publicaciones para responder preguntas. Con esta guía, estará listo para comenzar a anunciar y ganar recompensas. ¡Hagamos crecer juntos la comunidad Global.MuOnline !"
+  },
+  {
+    "title": "🎉 Inicio - Eventos",
+    "path": "/events",
+    "group": "🎉 EVENTOS",
+    "content": "🎉 EVENTOS La sección Eventos muestra una variedad de eventos emocionantes y llenos de acción disponibles para que los jugadores participen en el servidor. A continuación se muestra un desglose de los tipos de eventos: Eventos PvP y en equipos: Participa en partidas competitivas Jugador contra Jugador (PvP) en formatos 1 contra 1, en equipos y \"totalmente\". Pon a prueba tus habilidades en el Campeonato PVP , Gremio contra Gremio , Equipo contra Equipo , Guerra Gens y otros intensos eventos de combate. Guerras de gremios y batallas a gran escala: Participa en guerras de gremios masivas con eventos como Castle Siege y Arka War , que ofrecen oportunidades para que los gremios luchen por territorio, recursos y honor. Invasiones: Enfréntate a monstruos épicos en numerosas Invasiones de jefes y Invasiones de minijefes en todo el mundo del juego. Eventos especiales de temporada y únicos como Papá ​​Noel Maldito , Invasión de Caballos/Monos/Cabras/Goblins , Coloso Dorado y God of Darkness traen desafíos adicionales y recompensas raras. Eventos especiales de jefes mundiales: lucha contra jefes mundiales enormes, incluidos Grand World Bosses , Lord Ferea , Core Magriffy , Nix , Lord Silvester y más, donde los jugadores pueden unirse para derrotar a estos poderosos enemigos y obtener un valioso botín. Eventos diarios y de temporada: Eventos como Recompensas diarias , Pase de batalla y Regreso del comerciante Zyro brindan recompensas periódicas, lo que incentiva la actividad y el progreso diarios. Invasiones estacionales especiales como Lunar Rabbit o Fire Flame Invasion ofrecen desafíos únicos durante días festivos u ocasiones especiales. Misiones personalizadas y puntos calientes: Explora misiones personalizadas y puntos calientes dedicados con áreas de alto rendimiento para cultivar y misiones únicas, agregando profundidad al juego y recompensando la exploración.Cada evento ofrece recompensas únicas, batallas emocionantes y oportunidades sociales, creando una experiencia vibrante y atractiva para todos los jugadores en el servidor."
+  },
+  {
+    "title": "Eventos de Halloween",
+    "path": "/events/halloween-event",
+    "group": "🎉 EVENTOS",
+    "content": "Evento de Halloween ! ¡Colección Calabaza de la Suerte! ¡Recoge tantas Calabazas de la Suerte como puedas!\\ Cuando finalice el evento, toma una captura de pantalla que muestre la cantidad de cajas que has reunido y publícala en el canal de Eventos de Discord, incluido tu IGN (en el nombre del juego). ¡IMPORTANTE! La captura de pantalla debe cargarse antes de que finalice el evento; los envíos tardíos no se contarán. Calabaza de la suerte cae desde el nivel mínimo de monstruo 100. ¡Los coleccionistas más dedicados ganarán increíbles recompensas ! Las 10 mejores recompensas: 1. 🥇 500k Ruud, 30k WC, 3x boletos para tierras agrícolas 2. 🥈 300k Ruud, 25k WC, 2x boletos para tierras agrícolas 3. 🥉 200k Ruud, 20k WC, 1x boletos de tierras agrícolas 4. 150k Ruud, 15k WC 5. 130k Ruud, 13k WC 6. 100k Ruud, 10k WC 7. 100k Ruud, 10k WC 8. 75k Ruud, 5k WC 9. 75k Ruud, 5k WC 10. 75k Ruud, 5k WC 🕒 Duración del evento: Inicio: 2025 10 02 \\ Finaliza: 2025 10 31 00:00 Importante: La Calabaza de la Suerte no es comercializable."
+  },
+  {
+    "title": "Evento Lucky Coins",
+    "path": "/events/lucky-coins-event",
+    "group": "🎉 EVENTOS",
+    "content": "Evento de monedas de la suerte ¡Nuevo sistema de monedas de la suerte! Cada lunes a las 00:01 UTC , se distribuirá entre los ganadores un enorme premio de 200.000 WC y 1.000.000 Ruud . ¡Con 30 lugares ganadores, tus posibilidades de ganar son mayores que nunca! ¿Estás listo para tomar tu parte del pastel? A continuación le indicamos cómo unirse: 1. Recoge monedas de la suerte. 2. Regístrelo en el NPC Devias Delgado (192, 17). 3. Siga las clasificaciones en el sitio web de clasificación TOPS. 4. ¡Reclama tus fantásticos premios y se te entregarán como artículo por correo automáticamente! 5. ¡Vaya aún más grande la próxima vez y gane aún más! Tabla de premios PLACEHOLDER 8 WC Ruud VIP PLA CEHOLDER 14 1. PLACEHOLDER 19 25000 125000 VIP ORO 7 Días 2. P LACEHOLDER 30 20000 100000 VIP ORO 5 Días 3. PLACEHOLDER 40 15000 75000 VIP ORO 3 Días 4. PLACEHOLDE R 50 10000 50000 PLACEHOLDER 56 ... ... PLACEHOLDER 61 ... ... PLAC EHOLDER 67 7. 8000 40000 PLACEHOLDE R 78 ... ... ... PLACEHOLDER 84 ... 10. PLACEHOLDER 89 7000 35000 PLA CEHOLDER 95 ... . .. ... PLACE HOLDER 106 13. 6000 PLACEHOLDER 111 30000 PLACEHOLDER 117 ... ... PLACEHO LDER 122 ... ... PLACEHOLDER 127 16. 5000 25000 PLACEHOLDER R 138 ... ... ... PLACEHOLDER 143 ... 19. PL ACEHOLDER 149 4000 20000 PLACEHO LDER 154 ... PLACEHOLDER 159 ... ... ... P LACEHOLDER 165 22. PLACEHOLDER 170 3000 15000 PLACEHOLDER 175 ... ... PLAC EHOLDER 181 ... ... PLACEHOLDER 186 25. 2000 PLACEHOLDER 192 10000 PLACEHO LDER 197 ... ... PLACEHOLDER 202 ... ... PL ACEHOLDER 208 30. 2000 10000 PLAC EHOLDER 213"
+  },
+  {
+    "title": "Blood Castle (Castillo Sangriento)",
+    "path": "/events/blood-castle",
+    "group": "🎉 EVENTOS",
+    "content": "Castillo de sangre 🏰 Blood Castle 1–7 en las recompensas del juego | Nivel | 💰 WCoin | 🎯 Puntos de caza | 💎 Ruud | | | | | | | 1 | 0 | 20 | 200 | | 2 | 0 | 30 | 300 | | 3 | 0 | 40 | 500 | | 4 | 0 | 50 | 600 | | 5 | 0 | 60 | 700 | | 6 | 0 | 70 | 800 | | 7 | 100 | 80 | 900 | 🎯 Recompensas objetivas 🚪 Puerta del Castillo de Sangre (BC 1–6) Sin recompensa adicional 🚪 Puerta del Castillo de Sangre (BC 7) Jugador que destruye la Puerta. Recompensa: 💰 100 WCoin 💎 10,000 Ruud 🗿 Santo de la Estatua (BC 7) Jugador que destruye la Estatua. Recompensa: 💰 100 WCoin 💎 10,000 Ruud 🧱 Castillo de Sangre Nivel 8 ✅ Recompensas garantizadas 💰 100 WCoin 🎯 90 puntos de caza 💎 1,000 Ruud Probabilidad de obtención 🟡 Objetos antiguos : 1% 🎲 Recompensas aleatorias 🔹 80% de probabilidad Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Creation Acero del Cielo 🔸 20% de probabilidad Espada Divina del Arcángel Garras Absolutas del Arcángel Cetro Divino de Arcángel Ballesta Divina del Arcángel Bastón Divino del Arcángel Vara Divina del Arcángel 🏆 Recompensas objetivas (BC 8) 🚪 Puerta del castillo de sangre Jugador que destruye la Puerta. Recompensa: 💰 100 WCoin 💎 20,000 Ruud 🗿 Santo de la Estatua Jugador que destruye la Estatua. Recompensa: 💰 100 WCoin 💎 20,000 Ruud 🎁 Entregas especiales (todos los niveles) 🟡 Objetos antiguos — 0,15 % 🟢 Artículos excelentes — 1%"
+  },
+  {
+    "title": "Devil Square (Plaza del Diablo)",
+    "path": "/events/devil-square",
+    "group": "🎉 EVENTOS",
+    "content": "Plaza del Diablo ⚔️ Devil Square 1–6 Recompensas del juego | Nivel | 💰 WCoin | 🎯 Puntos de caza | 💎 Ruud | | | | | | | Cuadrado del Diablo 1 | 0 | 10 | 50 | | Cuadrado del Diablo 2 | 0 | 20 | 100 | | Cuadrado del Diablo 3 | 0 | 30 | 150 | | Cuadrado del Diablo 4 | 0 | 40 | 200 | | Cuadrado del Diablo 5 | 0 | 50 | 250 | | Cuadrado del Diablo 6 | 0 | 60 | 300 | Las recompensas se otorgan en función de participación en eventos y puntuación . 🔥 Devil Square 7 – Recompensas en el juego 🏆 Recompensa Top 1 garantizada 💰 100 WCoin 🎯 100 puntos de caza 💎 10,000 Ruud 🎲 Fondo de recompensas aleatorio (Devil Square 7) 🔹 80% de probabilidad Incluye Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Creation Incluido Jewel of Chaos 🔸 15% de probabilidad Hueso del Rey de la Muerte Cuero del infierno de Maine Llama del Fénix Oscuro Alma del Caballero del Rayo de la Muerte 🟣 5% de probabilidad Penta 🧿 Monstruos especiales (Cuadrado del Diablo 7) Chamán Magma Aparece solo en Devil Square Nivel 7 🎁 Entregas especiales (todos los niveles) 🟡 Objetos antiguos — 0,15% 🟢 Artículos excelentes — 1 %"
+  },
+  {
+    "title": "Chaos Castle (Castillo del Caos)",
+    "path": "/events/chaos-castle",
+    "group": "🎉 EVENTOS",
+    "content": "Castillo del Caos ⚔️ Castillo del Caos 1–6 Recompensas en el juego | Nivel | 🎯 Puntos de caza | 💎 Ruud | | | | | | Castillo del Caos 1 | 10 | 50 | | Castillo del Caos 2 | 20 | 100 | | Castillo del Caos 3 | 30 | 150 | | Castillo del Caos 4 | 40 | 200 | | Castillo del Caos 5 | 50 | 250 | | Castillo del Caos 6 | 60 | 300 | Las recompensas se otorgan en función de participación en eventos y supervivencia . 🎲 Recompensas por entrega de artículos (Castillo del Caos 1–6) Castillo del Caos 1–2 Gotas: 1 joya estándar aleatoria \\ O 🟡 0,30% de probabilidad de obtener un objeto antiguo Castillo del Caos 3–4 Gotas: 2 joyas estándar aleatorias \\ O 🟡 0,30% de probabilidad de obtener un objeto antiguo Castillo del Caos 5–6 Gotas: 3 joyas estándar aleatorias \\ O 🟡 0,30% de probabilidad de obtener un objeto antiguo 🔥 Chaos Castle 7 – Recompensas en el juego Chaos Castle 7 es un campo de batalla de alta intensidad donde solo sobrevive un jugador. 🎁 Entrega especial (CC 7) 🟡 2% de probabilidad de obtener un objeto antiguo ✅ Recompensas 100% garantizadas Jewel of Luck Jewel of Excellent Trozo de papel sospechoso Signo de Dimensiones 🏆 Recompensas del ganador 💰 500 WCoin 🎯 70 puntos de caza 💎 10,000 Ruud 👹 Recompensas por matar monstruos (CC 7) Obtenido por muerte de monstruo durante el evento: 💰 5 WCoin 🎯 100 puntos de caza 💎 100 Ruud"
+  },
+  {
+    "title": "Imperial Guardian",
+    "path": "/events/imperial-guardian",
+    "group": "🎉 EVENTOS",
+    "content": "Imperial Tutor Imperial Evento de guardián Imperial Guardian es un evento PvE de alta intensidad en el que eliminas oleadas, derrotas a minijefes y luchas contra jefes semanales para obtener botín garantizado , Ruud y fragmentos raros que se usan para mejoras. ✅ Gotas garantizadas (100%) Cada ejecución arroja 5 elementos aleatorios del grupo a continuación. Piscina de caída | Categoría | Artículo | Notas | | | | | | Joyas empaquetadas | Paquete Jewel of Soul | | | Joyas empaquetadas | Incluye Jewel of Life | | | Joyas empaquetadas | Incluido Jewel of Harmony | | | Joyas empaquetadas | Incluido Jewel of Bless | | | Joyas empaquetadas | Incluido Jewel of Chaos | | | Cajas de dominio | Caja de maestría (menor) | 1000 GP Ruud | | Cajas de dominio | Caja de dominio (estándar) | 5000 GP Ruud | | Cajas de dominio | Caja de Maestría (Mayor) | 10,000 GP Ruud | | Joyas Especiales | Jewel of Luck | | | Joyas Especiales | Jewel of Excellent | | | Joyas Especiales | Joya de Pleno | | | Joyas Especiales | Joya de Nivel | | 🧩 Fragmentos exclusivos de artefactos y pentagramas | Artículo | Utilizado para | | | | | Fragmentos de mitril | Progresión de artefacto/pentagrama || Fragmento de artefacto de araña (1 5 aleatorio) | Progresión de artefacto/pentagrama | | Runa elemental | Progresión del pentagrama | 👑 Mini jefes Recompensa: 2500 Ruud cada uno Lista de minijefes | Minijefes | | | | | | | | | | Intendente | Instructor de combate | Caballero Comandante | Gran Mago | | Maestro Asesino | Capitán de Caballería | Portador del escudo | Médico | | Caballeros | Guardaespaldas | Puerta 1 | Puerta 2 | | Puerta 3 | Puerta 4 | | | 📅 Recompensas semanales de jefe | Día | Jefe | wCoins | Puntos de caza | Ruud | | | | | | | | lunes | Destler | 100 | 50 | 10.000 | | Martes | Vermont | 100 | 50 | 10.000 | | miércoles | Kaito | 100 | 50 | 10.000 | | jueves | Galia | 100 | 50 | 10.000 | | viernes | Erkanne | 100 | 50 | 10.000 | | Sábado | Raimundo | 100 | 50 | 10.000 | | Domingo (1er Jefe) | Jerint | 100 | 100 | 10.000 | | Domingo (2do Jefe) | Gaion Kharein | 100 | 100 | 20.000 | ⚔️ ¿Listo para unirte? Traiga un grupo fuerte, elimine rápidamente y acumule recompensas en cada carrera: Imperial Guardian es una de las mejores fuentes de Ruud + materiales de joyas + fragmentos de mejora ."
+  },
+  {
+    "title": "Doppelganger",
+    "path": "/events/doppelganger",
+    "group": "🎉 EVENTOS",
+    "content": "doble 🧬 Evento doble Ingresa al Evento Doppelganger : un desafío PvE cronometrado donde cada muerte importa . Despeja la ruta, derrota a enemigos más fuertes y abre cofres llenos de joyas y materiales de progreso . ⚡ Información rápida | Categoría | Detalles | | | | | Objetivo principal | Elimina monstruos + derrota a las élites | | Mejor para | Puntos de caza • Ruud • Cultivo de joyas | | Objetivo de bonificación | Ice Walker (gran pago) | 🎁 Recompensas del evento 🥈 Cofre de Plata Caída aleatoria de 8 cantidades a continuación. | Tipo de caída | Recompensas | | | | | Joyas al azar | Jewel of Chaos • Jewel of Bless • Jewel of Soul • Jewel of Life • Jewel of Creation | | Clave | Llave de plata | 🥇 Cofre de oro Caída aleatoria de 18 cantidades a continuación. | Tipo de caída | Recompensas | | | | | Aleatorio | Fragmento de artefacto de araña ×6 | | Clave | Llave de oro | 🏆 Puntos de caza y Ruud Ganancias | Tipo de muerte | Puntos de caza | Ruud | | | : | : | | Cualquier monstruo | +5 | +20 | | Caminante sobre hielo | +100 | +30.000 |"
+  },
+  {
+    "title": "4to Evento (Boss Cent)",
+    "path": "/events/4th-event",
+    "group": "🎉 EVENTOS",
+    "content": "4to Evento Cuarto evento de misión: Boss Cent Prepárate para una pelea seria: Boss Cent es el objetivo principal del 4to evento de misión , y derrotarlo te otorga una recompensa garantizada cada vez. 📍 Ubicación Mapa: Lorencia Coordenadas de entrada: (131, 142) ✅ Recompensa del evento 🎁 Entrega 100% garantizada Mejora de EXP 50 % 24 horas y mejora de aumento de potencia durante 1 hora. Cuando derrotas a Boss Cent , recibes: 10 elementos aleatorios (tasa de obtención del 100 %) Siempre obtendrás 10 artículos , elegidos al azar del grupo de entrega a continuación. 🧾 Boss Cent Grupo de caída 💎 Joyas Jewel of Luck Jewel of Excellent Jewel of Socket 📦 Cajas de dominio Caja de Maestría (Mayor) Caja de Maestría (Estándar) 🎁 Paquetes de joyas Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation 🧿 Talismanes Asamblea del Talismán del Caos 🌱 Semillas Semilla (Fuego) Semilla (Agua) Semilla (Hielo) Semilla (Viento) Semilla (Lightning) Semilla (Tierra) 🔮 Esfera de semillas Esfera Semilla Nivel 5 🧩 Fragmento Fragmento de Resurrección 🗡️ Cómo participar (Pasos rápidos) 1. Ir a Lorencia 2. Mover a (131, 142) 3. Entra a la arena 4. Derrota a Boss Cent 5. Reclama tus 10 entregas aleatorias garantizadas Las recompensas son aleatorias de la lista: cultivar al jefe es la mejor manera de recolectarlo todo."
+  },
+  {
+    "title": "5to Evento (Boss Eunice)",
+    "path": "/events/5th-event",
+    "group": "🎉 EVENTOS",
+    "content": "5to Evento 5to evento de misión: Destruir Boss Eunice El 5.º evento de misión está disponible y tu objetivo es Boss Eunice . Derrota al jefe para reclamar recompensas garantizadas e impulsar tu progresión. 📍 Ubicación Mapa: Devias Coordenadas: (194, 13) Lugar de interés: Justo encima de la Iglesia de Devias ✅ Recompensas del evento 🎁 Entrega 100% garantizada Mejora de EXP 50 % 24 horas y mejora de aumento de potencia durante 1 hora. Cuando derrotas a Boss Eunice , recibes: 10 artículos aleatorios (100 % de tasa de aparición) 500 WCoin 5,000 Ruud Siempre recibirás 10 artículos , seleccionados al azar del grupo de entrega a continuación, además de las recompensas en moneda garantizadas. 🧾 Boss Eunice Grupo de entrega 💎 Joyas Jewel of Luck Jewel of Excellent Jewel of Socket 📦 Cajas de dominio Caja de Maestría (Mayor) Caja de Maestría (Estándar) 🎁 Paquetes de joyas Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation 🧿 Talismanes Asamblea del Talismán del Caos 🌱 Semillas Semilla (Fuego) Semilla (Agua) Semilla (Hielo) Semilla (Viento) Semilla (Lightning) Semilla (Tierra) 🔮 Esfera de semillas Esfera Semilla Nivel 5 🧩 Fragmento Fragmento de Resurrección 🗡️ Cómo participar (Pasos rápidos) 1. Ir a Desviaciones 2. Múdate a (194, 13) (encima de la Iglesia Devias ) 3. Enfréntate y derrota a Boss Eunice 4. Recoger: 10 gotas aleatorias (100%) 500 WCoin 5,000 Ruud Las recompensas son aleatorias del grupo; las muertes repetidas son la mejor manera de recolectarlo todo."
+  },
+  {
+    "title": "Guerra de Arka (Arka War)",
+    "path": "/events/arka-war",
+    "group": "🎉 EVENTOS",
+    "content": "Guerra de Arka ⚔️ Guerra Arka (evento de gremio) Arka War es un evento PvP de gremio semanal donde el objetivo es simple: mantener la Torre Sagrada durante más tiempo y asegurar las mejores recompensas. 🗓️ Horario Todos los sábados — 12:00 p.m. (hora del servidor) 📍 Dónde unirse Para participar regístrate/ingresa a través de: NPC: Señor Lesnar Ubicación: Lorencia — detrás de Loren Bar ✅ Requisitos Debes estar en un gremio Sólo pueden participar miembros del gremio 🎯 Cómo funciona 1. Entra en Arka War a través de Sir Lesnar . 2. Ve al mapa del evento Acheron y lucha por el control de la Torre Sagrada . 3. Tu rango se basa en cuánto tiempo sostienes la torre . 4. Gana el tiempo total de espera más largo. 🎁 Recompensas 🏆 Los 5 mejores jugadores (tiempo de espera más largo) Los 5 mejores jugadores reciben Runas elementales según el rango: | Clasificación | Recompensa | | | | | Top 1 | 10 runas elementales | | Top 2 | 9 runas elementales | | Los 3 primeros | 8 runas elementales | | Los 4 mejores | 7 runas elementales | | Los 5 mejores | 6 runas elementales | 🛡️ Recompensas del gremio Todas las recompensas a continuación se otorgan a Guild Master y Guild Members : Maestro del gremio 1500 wCoins 1500 puntos de caza 20,000 Ruud Miembros del gremio 1500 wCoins 1500 puntos de caza 20,000 Ruud"
+  },
+  {
+    "title": "Protector de Acheron",
+    "path": "/events/protector-of-acheron",
+    "group": "🎉 EVENTOS",
+    "content": "Protector de Aqueronte 🛡️ Guía Protector de Aqueronte Protector of Acheron es un evento de combate en el que tu objetivo es destruir el Obelisco Maldito mientras luchas contra oleadas de enemigos. 🎯 Objetivo Mata minions Destruye el Obelisco Maldito Reclamar recompensas 🎁 Recompensas ✅ Destruyendo el Obelisco Maldito Cuando el Obelisco es destruido, recibes: 1000 wCoins 20,000 Ruud Posibilidad de obtener 10 artículos aleatorios (obtenidos del grupo de botín a continuación) Grupo de botín de Obelisco (objetos posibles) Jewel of Luck Jewel of Excellent Jewel of Socket Caja de Maestría (Estándar) Caja de Maestría (Mayor) Frase Dorada Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation Asamblea del Talismán del Caos Semilla (Fuego, Agua, Hielo, Viento, Lightning, Tierra) Esfera Semilla Nivel 5 🧟 Derrotar a los Minions de la Torre Cada minion asesinado recompensa: 50 wCoins 2000 Ruud"
+  },
+  {
+    "title": "• Evento de Captura de Fotos",
+    "path": "/events/photo-event-capture-the-moment",
+    "group": "🎉 EVENTOS",
+    "content": "• Evento fotográfico: captura el momento Premios 1. 1er Lugar : 2,000,000 Ruud + $30 USD (o membresía VIP, o canjeable por WC) 2. 2do Lugar : 2,000,000 Ruud + $20 USD (o membresía VIP, o canjeable por WC) 3. 3er lugar : 1,000,000 Ruud + $10 USD (intercambiable por WC) 4. 4to lugar : 1,000,000 Ruud 5. 5to lugar : 1,000,000 Ruud Información del evento Duración del evento : comienza el 01/10/2025 y finaliza el 17/01/2025 a las 00:00 (hora del servidor UTC) . Todas las imágenes deben publicarse en el Canal de eventos de Discord . Los ganadores se seleccionarán al azar durante un sorteo en vivo el 18/01/2025 a las 13:00 (hora del servidor UTC) . Reglas 1. Cada jugador puede subir no más de 2 imágenes . 2. Las imágenes pueden cargarse directamente en el canal de eventos de Discord o alojarse externamente y compartirse allí. 3. Todas las fotografías deben tomarse en nuestro servidor . 4. La frase \"GLOBAL MU\" y el IGN (Nombre del juego) deben estar visibles en la imagen. 5. Un jugador sólo puede ganar 1 premio . 6. Cuando publiques una imagen en el Canal de Eventos, incluye tu nombre de personaje en el mensaje. 7. Todos los nombres de los jugadores se recopilarán y participarán en el sorteo en vivo para tener la oportunidad de GANAR premios . (Las imágenes genéricas o de bajo esfuerzo no se incluirán en Live Draw. Las presentaciones deben ir más allá de un simple personaje permanente en Lorencia; deben ser únicas y originales). ¡Que comience la competencia! ¡Envíe sus fotografías más hermosas, creativas, divertidas y artísticas ! ¡Que ganen los mejores fotógrafos!"
+  },
+  {
+    "title": "Sorteo en Vivo 2025",
+    "path": "/events/live-draw-event-2025",
+    "group": "🎉 EVENTOS",
+    "content": "Evento de sorteo en vivo 2025 Resumen del evento Fecha de inicio : 29 de enero de 2025 Fecha de finalización : 28 de febrero de 2025 Sorteo en vivo : 1 de marzo de 2025, a las 12:50 p.m. Transmitido en vivo en YouTube o Twitch . Requisitos para participar en el sorteo en vivo Paso 1: Arquero Dorado Remedio de Love Farming (Ubicado en Devias) Granja 32,000 Remedy of Love (cae de mobs de nivel 100 y superior ). La tasa de obtención de Remedy of Love es del 15% para usuarios normales y del 20% para usuarios VIP. En promedio, los usuarios normales obtienen aproximadamente 80 Rena por hora, mientras que los usuarios VIP adquieren alrededor de 115 Rena por hora. Recompensa : 2x Muun Pets (no intercambiables). Paso 2: Misión NPC Arquero dorado (ubicado en Devias) Reunir: 200.000 WCoins 250.000 puntos de caza Se requiere un mínimo de 25 reinicios maestros . Se requieren 2 mascotas Muun de Golden Archer. Recompensas : Su nombre aparece en las Clasificaciones de eventos de sorteo en vivo en el sitio web. Divertido Artículo de cerveza . Reglas 1. Un máximo de 3 cuentas por jugador pueden participar en el sorteo en vivo. Eso significa que tendrás 3 boletos para el sorteo en vivo. 2. 200 entradas están disponibles para el evento. Una vez que el recuento de entradas llegue a 200, el evento se detendrá y no se aceptarán más entradas. 3. El remedio del amor no es negociable en el juego. 4. El sorteo en vivo contará con 10 premios , sorteados al azar, comenzando con el premio más bajo (décimo lugar) y terminando con el gran premio (1er lugar) . 5. Todas las entradas de los participantes serán verificadas al finalizar el evento, antes de la transmisión en vivo. Premios Gran Premio (1er lugar) 1. Consola PlayStation 5: edición estándar Slim o alternativa en efectivo ($500) Otros premios 2. Nintendo Switch (modelo OLED): alternativa en blanco o efectivo ($300) 3. Altavoz Bluetooth portátil JBL Charge 5 con graves profundos o alternativa en efectivo ($130) 4. Auriculares inalámbricos para juegos SteelSeries Arctis Pro o alternativa en efectivo ($120) 5. Ratón inalámbrico para juegos SteelSeries Aerox 5 o alternativa en efectivo ($100) 6. Teclado para juegos SteelSeries Apex 3 RGB o alternativa en efectivo ($70) 7. Membresía ExitLag de 12 meses 8. $50 y 10,000,000 Ruud 9. $30 y 5.000.000 Ruud 10. $10 y 3.000.000 Ruud Notas importantes Las clasificaciones de eventos y los detalles del sorteo en vivo se mostrarán en la sección Clasificaciones de eventos de sorteo en vivo del sitio web. Asegúrese de cumplir todos los requisitos antes de que finalice el evento el 28 de febrero de 2025 para asegurar su entrada. Los organizadores se reservan el derecho de modificar o realizar cambios en los detalles, reglas o premios del evento si es necesario. Cualquier actualización se anunciará con antelación. Un Pase de batalla en el sitio web (tanto niveles Gratis como Premium ) estará disponible para este evento, ofreciendo recompensas y beneficios adicionales a los participantes. Los jugadores pueden compartir el evento en Facebook , foros u otras plataformas para promocionar el sorteo en vivo y ganar recompensas en moneda del juego ."
+  },
+  {
+    "title": "Eventos de Pascua (Easter)",
+    "path": "/events/easter-events",
+    "group": "🎉 EVENTOS",
+    "content": "EVENTOS DE PASCUA ¡Caza de conejos! ¿Cómo funciona? \\ Cada 4 horas, aparecerán 50 conejos enojados en todo el servidor. ¡Por cada conejo que mates, recibirás la friolera de 1000 Ruud !\\ Aparecerán aleatoriamente en uno de los siguientes mapas: Lorencia, Noria o Elbeland . ¡Cazalos y hazte rico! Importante: Este evento es perfecto para jugadores que aún no son lo suficientemente fuertes como para matar fácilmente monstruos Elite . 🕒 Duración del evento: \\ Inicio: 2025 04 20 XX:XX\\ Finaliza: 2025 04 27 XX:XX ¡Colección de regalos de Pascua! ¿Cómo funciona? \\ ¡Recoge tantas Cajas de Regalo de Pascua como puedas!\\ Cuando finalice el evento, toma una captura de pantalla que muestre la cantidad de cuadros que has reunido y publícala en el canal de Eventos de Discord, incluido tu IGN. ¡IMPORTANTE! La captura de pantalla debe cargarse antes de que finalice el evento; los envíos tardíos no se contarán. ¡Los coleccionistas más dedicados ganarán increíbles recompensas ! Las 10 mejores recompensas: 1. 🥇 700k Ruud, 30k WC, 1x 5ta Ala (tu elección) 2. 🥈 500k Ruud, 25k WC, 1x 5ta Alas (tu elección) 3. 🥉 300k Ruud, 20k WC, 1x 5ta Ala (tu elección) 4. 150k Ruud, 15k WC, 1x 4ta Ala (tu elección) 5. 150k Ruud, 15k WC, 1x 4ta Ala (tu elección) 6. 100k Ruud, 10k WC 7. 100k Ruud, 10k WC 8. 75k Ruud, 5k WC 9. 75k Ruud, 5k WC 10. 75k Ruud, 5k WC 🕒 Duración del evento: \\ Inicio: 2025 04 20 XX:XX\\ Finaliza: 2025 04 27 XX:XX"
+  },
+  {
+    "title": "Concurso de Creadores de Video",
+    "path": "/events/video-creator-contest",
+    "group": "🎉 EVENTOS",
+    "content": "Concurso de creadores de vídeos Concurso de mejor creador de vídeos Estamos organizando un Concurso de mejor creador de videos para la comunidad Global.MuOnline. Demuestre su creatividad, sus habilidades de edición y su amor por el servidor y gane dinero real además de enormes recompensas en el juego. 🏆 Premios TOP 1 100USD 200.000 WCoin 2.000.000 Ruud Alas de nivel 5 de tu elección TOP 2 50USD 100.000 WCoin 1.000.000 Ruud Alas de nivel 5 de tu elección TOP 3 25USD 50.000 WCoin 500.000 Ruud Alas de nivel 5 de tu elección 🎯 Tema Tu vídeo debe ser sobre Global.MuOnline . Puede elegir cualquier estilo, incluidos, entre otros: Tráiler del servidor/cinemática Montaje PvP Momentos divertidos / clips destacados Terreno agrícola o escaparate de eventos. Guía o consejos para nuevos jugadores. Exhibición general del servidor El objetivo principal: hacer que Global.MuOnline parezca divertido, activo y único . 📏 Requisitos Juego: Global.MuOnline Plataforma: El video debe cargarse en YouTube Duración: Recomendado entre 1 y 5 minutos Calidad: Se recomienda 1080p Idioma: Cualquiera (el título/descripción en inglés o los subtítulos son una ventaja) Música: Utilice únicamente música libre de derechos de autor o música que esté autorizado a utilizar. Contenido: No se permite contenido ofensivo, racista, político o NSFW 📤 Cómo participar 1. Crea tu video siguiendo los requisitos anteriores. 2. Súbelo a YouTube (público o no listado). 3. Formato de título sugerido: > Global.MuOnline – Título de tu vídeo 4. En la descripción de YouTube, incluya: Nombre del servidor: Global.MuOnline Sitio web: https://global.muonline.io (o su enlace oficial)5. Únase a nuestro Discord y publique su enlace de YouTube en el canal del concurso de videos (por ejemplo: video contest ). Solo se contarán las entradas enviadas en el canal de concurso de Discord designado. 🗓 Fecha límite Fecha límite de envío: 30 de noviembre de 2025 , 23:59 (hora del servidor) Los videos enviados después de la fecha límite no participarán en el concurso. ⚖️ Selección de ganador El Equipo de personal de Global.MuOnline revisará todas las entradas válidas y seleccionará los 3 mejores según: Creatividad y originalidad. Calidad de edición y presentación. Qué tan bien representa el video a Global.MuOnline Entretenimiento general / factor “exageración” Se pueden considerar las reacciones de la comunidad (me gusta, comentarios, acciones compartidas), pero la decisión final pertenece al personal . 📚 Reglas adicionales Puedes enviar más de un video, pero solo puedes ganar un premio . Los videos deben realizarse para Global.MuOnline y no deben ser robados ni reutilizados de otros servidores. Cualquier intento de hacer trampa (vistas falsas, clips robados, marcas de agua editadas, etc.) resultará en la descalificación. Al participar, le das permiso a Global.MuOnline para usar tu video para promoción (sitio web, Discord, redes sociales, etc.), con crédito para ti como creador. Si tiene alguna pregunta, comuníquese con un miembro del personal en Discord o pregunte en el canal de soporte."
+  },
+  {
+    "title": "Evento Mine",
+    "path": "/events/mine-event",
+    "group": "🎉 EVENTOS",
+    "content": "Evento mío ⛏️ Evento de mina (Mina Kubera) Mine Event es un evento agrícola en el que destruyes nodos de minas para recibir x1 caída aleatoria cada vez. ✅ Cómo Participar 1. Cuando comience el evento, obtén el artículo requerido de Luman Barmaid : Elección de Pandora 2. Viaja a la Mina Kubera . 3. Encuentra el Miner NPC y comienza a minar. 4. Destruye los nodos míos para ganar recompensas. 🎁 Recompensas Cada mina destruida otorga x5 de entrega aleatoria de la lista siguiente. 📦 Lista desplegable aleatoria Jewel of Chaos Jewel of Soul Jewel of Bless Jewel of Life Jewel of Creation Jewel of Harmony Piedra de refinación inferior Piedra de mayor refinamiento Flor de cerezo dorada Fragmento de Mithril Runa elemental Jewel of Luck Joya de Adicional Caja de Maestría (Menor) Caja Dorada Sellada Caja plateada sellada"
+  },
+  {
+    "title": "💁 Inicio - Guía Principiantes",
+    "path": "/newbie-guide",
+    "group": "💁 GUÍA DE PRINCIPIANTES",
+    "content": "💁 GUÍA PARA NOVATOS TIPS útiles para principiantes WC/HuntP/Ruud Fuentes 🌾Mapa de tierras agrícolas \\[Q\\] Play Box Flor de Cerezo 🛡️ Cómo conseguir el mejor Gear"
+  },
+  {
+    "title": "Consejos Útiles de Inicio",
+    "path": "/newbie-guide/starter-useful-tips",
+    "group": "💁 GUÍA DE PRINCIPIANTES",
+    "content": "CONSEJOS ÚTILES PARA PRINCIPIANTES ¡CONSEJOS útiles para empezar! Para garantizar un buen comienzo en el juego, aquí tienes algunos consejos y estrategias muy recomendados: ¿Dónde conseguir Zen? Kalima \\[Niveles 3 7]: Estos mapas tienen la tasa de aparición de Zen más alta. Es la forma más rápida de ganar Zen, pero ten en cuenta que la progresión de nivel puede ser más lenta debido a que hay menos monstruos. ¿Dónde conseguir joyas estándar? Castillo de sangre 8 (BC8) Cuadrado del Diablo 7 (DS7) Isla Granja \\ Estos mapas tienen tasas de caída significativamente más altas de artículos valiosos, incluidas las joyas estándar. ¿Qué es el mapa de Farm Island? Un mapa dedicado con mayores tasas de caída y recompensas únicas. Obtenga más información sobre Farm Island aquí. ¿Qué agregar a MU Helper? Elementos recomendados para incluir en la configuración de MU Helper: Monedas de la suerte: Recoge y registra monedas de la suerte y compite en las clasificaciones de las mejores monedas de la suerte. Cherry Box: Contiene valiosas recompensas, incluidos boletos para Farm Island. Cajas Selladas: Ofrece entradas para eventos, Talismán de la Suerte y Joyas. Cajas Rojas/Azules/Verdes: Drops Jewels y Zen. Medalla de Plata / Oro : Drops Jewels y Zen. Otros artículos: ¡Explora y descubre más artículos que vale la pena coleccionar! ¿Dónde conseguir cristal de desastre, cristal de evolución y piedra preciosa de rubí? Dos formas principales de obtener estos valiosos recursos: 1. Recoger fragmentos: Los fragmentos caen de Monstruos de Invasión Dorada , BC8 , DS7 y Farm Island .2. Derrota a los jefes superiores: Obtén los elementos completos directamente de ellos. ¿Dónde conseguir GP (Ruud)? Participa en Eventos e Invasiones para ganar GP. La Invasión de jefes de élite es la forma más eficiente de reunir GP: Sucede 12 veces al día con 300+ jefes apareciendo en 9 mapas. Recompensa por jefe: 500 GP."
+  },
+  {
+    "title": "Fuentes de WC, HuntP y Ruud",
+    "path": "/newbie-guide/wc-huntp-ruud-sources",
+    "group": "💁 GUÍA DE PRINCIPIANTES",
+    "content": "WC/HuntP/Ruud Fuentes Global MU Server: Guía para adquirir WCoins, puntos de caza y Ruud Maximiza tus recompensas en el juego participando en varios eventos y derrotando jefes en todo el servidor Global MU. Esta guía describe los mejores métodos para ganar WCoins , Hunt Points y Ruud a través de diferentes actividades y eventos. 1. Castillo de sangre 8 Recompensas por jugar en solitario: Finalización de la Misión Divina: 100 WCoins 90 puntos de caza 5,000 Ruud Destrucción de puertas y estatuas: 100 WCoins 20,000 Ruud 2. Cuadrado del Diablo 7 Recompensa máxima (garantizada para los primeros 1): 100 WCoins 100 puntos de caza 10,000 Ruud 3. Castillo del Caos 7 Terminación general: 500 WCoins 70 puntos de caza 5,000 Ruud Recompensas por matar monstruos: 5 WCoins por muerte 100 puntos de caza por muerte 100 Ruud por muerte 4. Evento de Pandora Recompensa por participación: 1000 WCoins 50 puntos de caza 1000 Ruud 5. Imperial Jefes semanales de guardián Recompensas diarias del jefe: | Jefe | Monedas W | Puntos de caza | Ruud | | | | | | | Destler (lunes) | 100 | 50 | 10.000 || Vermont (martes) | 100 | 50 | 10.000 | | Kaito (miércoles) | 100 | 50 | 10.000 | | Galia (jueves) | 100 | 50 | 10.000 | | Erkanne (viernes) | 100 | 50 | 10.000 | | Raymond (sábado) | 100 | 50 | 10.000 | | Jerint (primer domingo) | 100 | 100 | 10.000 | | Gaion Kharein (segundo domingo) | 100 | 100 | 10.000 | 6. Guerra Arka Recompensas del maestro del gremio: 1,500 WCoins 1500 puntos de caza 20,000 Ruud Recompensas para miembros del gremio: 1,500 WCoins 1500 puntos de caza 20,000 Ruud 7. Protector de Acheron Destrucción del Obelisco Maldito: 1000 WCoins 20,000 Ruud Derrota de los Minions de la Torre: 10 WCoins 1000 Ruud 8. Eventos de invasión | Tipo de invasión | Monedas W | Ruud | | | | | | Invasión del Dragón Rojo | 100 | 5.000 | | Invasión Dorada | 15 | 250 | | Lunar Invasión de conejos | | 20 | | Fire Flame Ghost Invasión | | 20 | | Pouch of Blessing Invasión | 15 | 250 | | White Wizard Invasión | 100 | 5.000 | | Invasión de pollos | 10 | 100 | 9. Jefes especiales | Nombre del jefe | Monedas W | Punto de caza | Ruud | | | | | || Ice Queen | 50 | 0 | 500 | | Gorgon | 50 | 0 | 500 | | Balrog | 50 | 0 | 500 | | Hydra | 50 | 0 | 500 | | Zaikan | 50 | 0 | 500 | | Kundun | 500 | 0 | 10.000 | | Selupan | 1.000 | 0 | 20.000 | | Medusa | 1.000 | 0 | 20.000 | | Nightmare | 1.000 | 0 | 20.000 | | Erohim | 1.000 | 0 | 50.000 | | Élites | 10 | 50 | 500 | | Batalla de jefes juntos | 1.000 | 0 | 20.000 | | Jefe mundial | 250 | 0 | 10.000 | | Gran Jefe Mundial | 1.000 | 0 | 20.000 | | Core Magriffy | 1.000 | 0 | 20.000 | | Lord Silvester | 1.000 | 0 | 20.000 | | Lord of Ferea | 1.000 | 0 | 20.000 | | Boss Nix | 10.000 | 0 | 20.000 | | God of Darkness | 1.000 | 0 | 20.000 | | Cuarto Evento Boss Cent | 500 | 0 | 5000 | | 5to Evento Boss Eunice (Robot) | 1.000 | 0 | 20.000 | 10. Mazmorras de élite y eventos adicionales Grand World Boss y otras mazmorras de élite ofrecen recompensas sustanciales. Asegúrese de participar regularmente para maximizar sus ganancias. Consejos para maximizar las recompensas 1. Participación diaria: Participa en invasiones y eventos de jefes diarios para acumular recompensas constantes. 2. Actividades del gremio: Únete a un gremio para participar en Arka War y otros eventos específicos del gremio para obtener recompensas adicionales. 3. Conocimiento de eventos: Manténgase informado sobre eventos de tiempo limitado como Pandora y eventos especiales de jefes para aprovechar recompensas únicas. 4. Juego en solitario o en equipo: Algunos eventos ofrecen diferentes recompensas según la participación en solitario o en equipo. Elige el modo que mejor se adapte a tu estilo de juego para optimizar las recompensas. 5. Administración de recursos: Asegúrate de tener suficiente moneda del juego (Zen) y recursos para participar en eventos de alta recompensa sin interrupciones. Para obtener más ayuda o consultas sobre eventos y recompensas específicos, visite nuestro servidor Discord o comuníquese con nuestro equipo de soporte. ¡Feliz caza y que tus aventuras sean gratificantes en Global MU Server !"
+  },
+  {
+    "title": "🌾 Mapa Farm Land",
+    "path": "/newbie-guide/farm-land-map",
+    "group": "💁 GUÍA DE PRINCIPIANTES",
+    "content": "🌾Mapa de tierras agrícolas 🗺️ ¿Qué es el Mapa de Tierras Agrícolas? Farm Land es un mapa especial diseñado para cultivar artículos valiosos .\\ Ofrece un entorno seguro y gratificante para los jugadores activos que disfrutan recolectando botines raros. 🎟️Requisitos de ingreso Para ingresar a Tierras agrícolas , necesitarás un Boleto de tierras agrícolas . Podrás obtenerlo de dos formas: Gotas: De algunos de los jefes más fuertes del servidor. Intercambio: Intercambia x255 Cerezas Doradas en el NPC Noria . ⏱️ Tiempo de cultivo Una vez que ingreses, tendrás 4 horas para cultivar artículos valiosos. Después de eso, serás eliminado automáticamente del mapa. Puedes abandonar Farm Land y se guardará el tiempo restante. Puedes volver más tarde sin utilizar un billete nuevo. ⚠️ Reglas y detalles importantes OFFHelper: ❌ Desactivado : se requiere juego activo. Acceso a la bóveda: 🚫 No hay bóveda disponible , así que traiga un inventario vacío para obtener la máxima eficiencia. PvP: 🕊️ Discapacitado : disfruta de una experiencia agrícola segura sin interferencias. 💎 ¿Qué artículos caen en las tierras agrícolas? | ¿Qué elementos aparecen en Farm Land? | | | | Jewel of Bless | | Jewel of Soul || Jewel of Chaos | | Jewel of Life | | Jewel of Creation | | Jewel of Harmony | | Uriel Pluma | | Piedra preciosa | | Jewel of Luck | | Jewel of Excellent | | Joya de Nivel | | Joya de Pleno || Joya del Guardián | | Signo de Dimensiones | | Trozo de papel sospechoso | | Oración de oro | | Runa elemental | | Objetos antiguos Tasa de obtención : 1.00% |"
+  },
+  {
+    "title": "📚 Comandos del Servidor",
+    "path": "/commands",
+    "group": "📚 COMANDOS",
+    "content": "📚 COMANDOS | /re \\[activar/desactivar] | Activar/desactivar susurro. | | | | | /paquete | Estado de asesino claro. | | /publicación | Envía un mensaje al chat global. | | /s \\[puntos] | Agrega puntos a la Fuerza. | | /a \\[puntos] | Agrega puntos a la agilidad. | | /v \\[puntos] | Agrega puntos a la vida. || /e \\[puntos] | Agrega puntos a la Energía. | | /c \\[puntos] | Agrega puntos al comando. | | /re \\[activar/desactivar] | Activar/desactivar solicitudes en el juego. | | /mover | Mover a un mapa. | | /ware | Cambiar de almacén. | | /leer | restablece los puntos de estadísticas de tu personaje. 250M Zen tarifa por NON VIP 50M Zen tarifa por VIP | | /mlreset | Restablece tus puntos de habilidad maestra. 250M Zen tarifa para NON VIP 50M Zen tarifa para VIP || /paquete \\| /desempaquetar | Montar/Desmontar Joyas. | | Presione F8 | Para abrir la ventana de clasificación. | | /r | Utilice este comando en el evento de prueba. | | /guerra | Desafía a otro gremio. | | /offstore | Abra la tienda personalizada sin conexión. | | /bloquear (Contraseña) | Usar este comando le costará 100 HP (puntos de caza) para bloquear sus artículos al salir de su cuenta, incluso si alguien quiere vender sus artículos a algún NPC. Tampoco puedes eliminar caracteres. | | /unlock (Contraseña | Usar este comando le costará 100 HP (puntos de caza) para desbloquear los elementos en su cuenta (consulte /lock(Contraseña). || /setparty (Contraseña) | Crea una fiesta con una contraseña. | | /joinparty (Contraseña) | Para unirse a la fiesta usando una contraseña. | | /restablecer | Usar este comando te costará 15 000 WC restablecer tus puntos de logro. | | /renombrar \\ | Usar este comando te costará 15,000 WC por el nombre de tu personaje. ¡Importante no debes estar en el gremio! | | /tierras de cultivo | Este comando muestra el tiempo restante en el mapa de tierras agrícolas | | Presione F10 | Función de cámara 3D. | | | || Presione F11 | Para restaurar la cámara 3D predeterminada | | Presione F12 | Para poner el cliente en modo bandeja/ocultar con bajo consumo de CPU | | Presione F7 | Para abrir Advance Antilag System | | Mantenga presionada la tecla CTRL + clic derecho en los elementos | Para vender artículos automáticamente en npc | | /changeclass dw/dk/wz/elf/mg/dl/su/rf | Esto le costará 20 000 wCoins. No puedes cambiar de clase mientras el personaje tenga elementos equipados. Además, se restablecerán el nivel de maestro, la misión y la habilidad del personaje. Sin embargo, tus estadísticas y reinicios siguen intactos. | | /clearinv | Para eliminar todos los artículos de su inventario (no los artículos equipados): verifique dos veces su inventario/bolsa antes de ejecutar este comando. No reembolsaremos ningún artículo perdido debido a negligencia del jugador. || /evo | Cambiar de clase a 2º y 3º Cuesta 1.800.000.000 zen. | | /ooh | Almacén abierto (bóveda) solo para VIP. |"
+  },
+  {
+    "title": "👾 Inicio - Invasiones",
+    "path": "/invasions",
+    "group": "👾 INVASIONES",
+    "content": "👾 INVASIONES La sección Guía de invasión proporciona información esencial sobre la variedad de invasiones de monstruos que ocurren regularmente en el servidor. Las invasiones son eventos especiales en los que aparecen monstruos poderosos en ubicaciones específicas, lo que brinda a los jugadores la oportunidad de luchar contra enemigos únicos y ganar valiosas recompensas. Esto es lo que los jugadores pueden esperar de cada invasión: Tipos de invasiones: Desde invasiones clásicas como la Invasión Dorada y el Dragón Rojo hasta eventos estacionales como Papá Noel Maldito y Lunar Rabbit , cada invasión trae diferentes tipos de monstruos raros. Las apariciones especiales de jefes como Lord Ferea , Core Magriffy y God of Darkness prometen desafíos épicos para los jugadores que buscan un botín poderoso. Recompensas: Las invasiones ofrecen oportunidades para obtener artículos exclusivos, moneda y recompensas especiales. Derrotar a los jefes de invasión puede generar equipos raros, materiales de artesanía u objetos de eventos únicos que no se encuentran en el juego normal. Ubicaciones y tiempos: Cada invasión ocurre en intervalos específicos, lo que permite a los jugadores prepararse y formar equipos para lograr la máxima efectividad. La guía proporcionará detalles sobre cuándo y dónde tienen lugar estas invasiones, para que los jugadores no se pierdan la acción. Estrategias y consejos: Cada invasión requiere estrategias diferentes. Algunos monstruos pueden tener mucha salud y ataque, mientras que otros aparecen en oleadas o en múltiples ubicaciones, lo que hace que el trabajo en equipo sea esencial. La guía ofrece consejos para ayudar a los jugadores a superar con éxito cada tipo de invasión. Con la Guía de Invasión , los jugadores pueden mantenerse informados y listos para enfrentar cada invasión, maximizando sus posibilidades de éxito y valioso botín en el servidor."
+  },
+  {
+    "title": "Invasión del Dragón Rojo",
+    "path": "/invasions/red-dragon-invasion",
+    "group": "👾 INVASIONES",
+    "content": "Invasión del Dragón Rojo Invasión del Dragón Rojo Los dragones están invadiendo Lorencia, Noria y Devias , y el Dragón Rojo puede aparecer en una ubicación aleatoria en cada invasión. Encuéntralo rápido, forma un equipo (o compite con otros) y termina la lucha por las recompensas. 🗺️ Descripción general de la invasión Ubicaciones de generación (aleatorias) El Dragón Rojo aparecerá en uno de los siguientes mapas: Lorencia Noria Desviaciones Mire mensajes del sistema y coordine con otros jugadores para localizar el engendro rápidamente. 🎁 Recompensas Derrota al Dragón Rojo y recibe: 2x Jewel of Bless 100 WCoin 5000 Ruud"
+  },
+  {
+    "title": "Invasión Dorada (Golden)",
+    "path": "/invasions/golden-invasion",
+    "group": "👾 INVASIONES",
+    "content": "Invasión Dorada Invasión dorada: monstruos y recompensas Durante la Invasión Dorada , los monstruos dorados aparecen aleatoriamente en varios mapas. Derrótalos para ganar recompensas en moneda garantizadas y 2 artículos aleatorios del grupo de recompensas. ✅ Recompensas garantizadas (por muerte) Cada muerte de un monstruo de Golden Invasion otorga: 15 WCoin 250 Ruud 👑 Lista de monstruos dorados Golden Budge Dragon Golden Rabbit Golden Titan Golden Soldier Golden Goblin Golden Derkon (Dragón) Golden Lizard King Golden Vepar Golden Tantalos Golden Wheel Golden Dark Knight Golden Devil Golden Stone Golem Golden Crust Golden Satyros Golden Twin Tail Golden Iron Knight Golden Napin Great Golden Dragon 🎁 Entrega de artículos (aleatorio) 🎲 2 gotas aleatorias (por muerte) Cada monstruo derrotado arroja 2 elementos aleatorios del siguiente grupo: Caja de Kundun (Nivel 1 a 5) (el nivel depende del monstruo) Rama de flor de cerezo roja Rama de flor de cerezo dorada Caja de juegos Cherry Blossom Jewel of Bless Siempre obtienes recompensas en moneda , más 2 artículos aleatorios de la lista anterior."
+  },
+  {
+    "title": "Invasión del Conejo Lunar",
+    "path": "/invasions/lunar-rabbit-invasion",
+    "group": "👾 INVASIONES",
+    "content": "Lunar Rabbit Invasión Invasión de conejos ¡La Invasión de Conejos está activa! Los conejos aparecerán en puntos aleatorios, así que sigue moviéndote, escanea el mapa y cultiva tantos como puedas para obtener Ruud consistentes y objetos valiosos. 🗺️ Resumen del evento Ubicaciones: Lost Tower, Atlans, Tarkan, Aida, Kanturu 1, Raklion 1 (puntos de generación aleatorios) Total de conejos: 15 por mapa Patrón de reaparición: Generaciones aleatorias (esté preparado para buscar constantemente) Los engendros son aleatorios: mantenerse móvil y cubrir áreas grandes es la mejor manera de encontrar más conejos. 🎁 Recompensas (por conejo) ✅ Garantizado 20 Ruud 🎲 50 % de probabilidad de obtención (recompensa aleatoria) Cada Conejo tiene un 50 % de probabilidad de soltar uno de los siguientes: Fragmento de artefacto de araña Jewel of Soul 5.000.000 Zen En promedio, aproximadamente la mitad de los conejos que derrotes obtendrán una recompensa adicional: cuanto más mates, más consistentes serán tus ganancias."
+  },
+  {
+    "title": "Invasión Fire Flame Ghost",
+    "path": "/invasions/fire-flame-ghost-invasion",
+    "group": "👾 INVASIONES",
+    "content": "Fire Flame Ghost Invasión Fire Flame Ghost Invasión Los fantasmas de llamas de fuego están invadiendo múltiples mapas con coordenadas aleatorias . Cazalos y cultiva Ruud garantizado con una gran posibilidad de obtener objetos extra valiosos. 🗺️ Descripción general de la invasión Ubicaciones: Torre Perdida, Atlans, Tarkan, Aida, Kanturu 1, Raklion 1 (coordenadas aleatorias) Total de monstruos: 15 fantasmas de llamas de fuego por mapa 🎁 Recompensas (por muerte) ✅ Garantizado 20 Ruud 🎲 50 % de probabilidad de obtención (recompensa aleatoria) Cada Fire Flame Ghost tiene un 50% de posibilidades de obtener uno de los siguientes: 5.000.000 Zen Fragmento de artefacto de araña Jewel of Life Siempre obtienes 20 Ruud y cada muerte tiene una probabilidad independiente de 50 % de obtener una recompensa adicional."
+  },
+  {
+    "title": "Invasión Pouch of Blessing",
+    "path": "/invasions/pouch-of-blessing-invasion",
+    "group": "👾 INVASIONES",
+    "content": "Pouch of Blessing Invasión Pouch of Blessing Invasión Recoge Bolsas de bendición en múltiples mapas para obtener recompensas en moneda garantizadas y la oportunidad de ganar Runas elementales . 🗺️ Descripción general de la invasión Ubicaciones: Lost Tower, Atlans, Tarkan, Aida, Kanturu 1, Raklion 1 (puntos de generación aleatorios) Total de bolsas: 15 por mapa 🎁 Recompensas ✅ Garantizado (Por bolsa recogida) 15 WCoin 250 Ruud 🎲 Posibilidad de entrega (por bolsa) 50% de probabilidad de recibir 5 mil zen o 1x Runa elemental o Jewel of Soul Cada bolsa otorga la recompensa monetaria garantizada y cada una tiene un 50 % de probabilidad independiente de obtener una Runa elemental ."
+  },
+  {
+    "title": "Invasión del Mago Blanco",
+    "path": "/invasions/white-wizard-invasion",
+    "group": "👾 INVASIONES",
+    "content": "White Wizard Invasión White Wizard Invasión El White Wizard ha regresado y puede aparecer en puntos de generación aleatorios en varios mapas. Muévete rápido, busca de manera eficiente y asegura el golpe final para reclamar las recompensas. 🗺️ Descripción general de la invasión Ubicaciones: Lorencia , Noria , Devias (puntos de generación aleatorios) Objetivo: Localizar y derrotar al White Wizard Regla de aparición: El White Wizard puede aparecer en cualquier coordenada dentro de estos mapas Debido a que el engendro es completamente aleatorio, escanear áreas amplias y coordinarte con otros jugadores te ayudará a encontrarlo más rápido. 🎁 Recompensas (Golpe final) Derrotar a White Wizard otorga: 3 joyas empaquetadas al azar \\ Posibles recompensas: Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation 1x Anillo de Mago (objeto raro con atributos únicos) 100 WCoin 5,000 Ruud ."
+  },
+  {
+    "title": "Invasión de Mini Bosses",
+    "path": "/invasions/mini-bosses-invasion",
+    "group": "👾 INVASIONES",
+    "content": "Invasión de mini jefes Invasión de minijefes Los minijefes deambulan por el mundo: derrótalos para obtener recompensas monetarias garantizadas y un desafío adicional: cada jefe invoca monstruos de élite al morir con Ruud + gotas de joyas adicionales. ✅ Recompensas garantizadas (por minijefe) 50 WCoin 500 Ruud Invocación de monstruos de élite: Después de que el jefe muere, se generan monstruos de élite y pueden soltar Ruud + joyas adicionales. Mata al jefe rápidamente y luego elimina a las élites para obtener ganancias adicionales: las élites son parte de la recompensa. 👑 Lista y ubicaciones de minijefes ❄️ Ice Queen Ubicación: Devias Recompensas: 50 WCoin, 500 Ruud + monstruos de élite (Ruud y joyas) 🐍 Gorgon Ubicación: Mazmorra 3 Recompensas: 50 WCoin, 500 Ruud + monstruos de élite (Ruud y joyas) 🔥 Balrog Ubicación: Torre Perdida 7 Recompensas: 50 WCoin, 500 Ruud + monstruos de élite (Ruud y joyas) 🌊 Hydra Ubicación: Atlans 2 y Atlans 3 Recompensas: 50 WCoin, 500 Ruud + monstruos de élite (Ruud y joyas) 🦂 Zaikan Ubicación: Tarkan 2 Recompensas: 50 WCoin, 500 Ruud + monstruos de élite (Ruud y joyas) Las muertes de Mini Boss se pueden disputar: asegura la muerte y prepárate para enfrentar la ola de élite inmediatamente después."
+  },
+  {
+    "title": "Invasión Elemental de Acheron",
+    "path": "/invasions/acheron-elemental",
+    "group": "👾 INVASIONES",
+    "content": "Elemental de Aqueronte 🌪️ \\[Invasión] Elemental de Acheron Un evento de invasión en múltiples mapas de la región de Acheron. Caza a los invasores en busca de moneda y botín aleatorio. 📍 Mapas de eventos Aqueronte Alkmar Ubaid Deber 👾 Generación de monstruos 20 monstruos por mapa 🎁 Recompensas Por muerte de monstruo 25 wCoins 250 Ruud Oportunidad de conseguir joyas Oportunidad para Cherry Blossom Play Box Fragmento de mitril Entrega de artículos 2 artículos aleatorios (caída aleatoria)"
+  },
+  {
+    "title": "📦 Inicio - Bolsas de Evento",
+    "path": "/event-bags-box",
+    "group": "📦 CAJAS Y BOLSAS DE EVENTO",
+    "content": "📦 BOLSAS/CAJAS PARA EVENTOS Información de categoría de cajas \\ \\ La categoría Cajas muestra la lista de posibles recompensas para varias cajas disponibles en el servidor. Si bien es posible que algunas casillas no estén activas actualmente, está previsto utilizarlas en eventos futuros. Tenga en cuenta que las listas desplegables están sujetas a cambios según las actualizaciones o los ajustes del servidor. Recomendamos encarecidamente a los jugadores que consulten esta página de guía con regularidad para mantenerse actualizados sobre los detalles más recientes y asegurarse de no perderse ningún cambio o próximas recompensas."
+  },
+  {
+    "title": "Corazón de Amor (Heart of Love)",
+    "path": "/event-bags-box/heart-of-love",
+    "group": "📦 CAJAS Y BOLSAS DE EVENTO",
+    "content": "Corazón de Amor 💗 Corazón de amor Lista desplegable Tasas de caída 20% → Mascota Muun aleatoria (caducidad de 3 horas) 80% → 1.000.000 Zen Posibles mascotas Muun (Lv1) mascota luki mascota Guillermo Mascota Tibetton Mascota Wooparoo Mascota Quirón Desmodus de mascotas > Nota: Esta lista desplegable puede cambiar en futuras actualizaciones. Consulte esta página nuevamente para obtener la última versión."
+  },
+  {
+    "title": "Medallas de Plata y Oro",
+    "path": "/event-bags-box/silver-and-gold-medal",
+    "group": "📦 CAJAS Y BOLSAS DE EVENTO",
+    "content": "Medalla de Plata y Oro 🏅 Recompensas de medallas de plata y oro 🥈 Medalla de Plata 50% → 2,000,000 Zen 50% → x1 artículo estándar aleatorio 🥇 Medalla de Oro 50 % → 3 000 000 Zen 50% → x1 artículo estándar aleatorio"
+  },
+  {
+    "title": "Cintas Roja/Verde/Azul",
+    "path": "/event-bags-box/red-green-blue-ribbon",
+    "group": "📦 CAJAS Y BOLSAS DE EVENTO",
+    "content": "Cinta roja/verde/azul 🎀 Caja de cinta roja / verde / azul Tasas de caída 10% → x1 joya aleatoria 90% → 5.000.000 Zen Posibles Joyas (10%) Jewel of Chaos Jewel of Soul Jewel of Bless Jewel of Life Jewel of Creation"
+  },
+  {
+    "title": "Caja de Flor de Cerezo",
+    "path": "/event-bags-box/cherry-blossom-box",
+    "group": "📦 CAJAS Y BOLSAS DE EVENTO",
+    "content": "Caja de flor de cerezo 🌸 Caja de flor de cerezo Lista desplegable | Artículo | Tasa de caída | | | : | | Flor de cerezo dorada | 10% | | Rama de flor de cerezo blanca | 20% | | Rama de flor de cerezo rojo | 10% | | Vino de flor de cerezo | 20% | | Pastel de arroz con flor de cerezo | 20% | | Pétalo de flor de cerezo | 20% |"
+  },
+  {
+    "title": "Intercambio Flor de Cerezo",
+    "path": "/event-bags-box/cherry-blossom-exchange",
+    "group": "📦 CAJAS Y BOLSAS DE EVENTO",
+    "content": "Intercambio de flores de cerezo 🌸 Espíritu de flor de cerezo — Recompensas de intercambio Intercambia ramas de cerezo específicas para recibir x1 recompensa aleatoria . ⚪ 10x Ramas de cerezo blanco → x1 Artículo aleatorio Posibles recompensas: Incluido Jewel of Soul Incluido Jewel of Chaos Incluido Jewel of Creation Zen Caja 250M 🔴 30x Ramas de cerezo rojo → x1 Artículo aleatorio Posibles recompensas: Llave de Plata llave de oro Zen Caja 500M 🟡 255x Ramas de cerezo dorado → x1 Artículo aleatorio | Recompensa | Oportunidad | | | : | | Boleto de tierra agrícola | 30% | | Zen Caja 1 mil millones | 70% |"
+  },
+  {
+    "title": "Caja de Plata (Silver Box)",
+    "path": "/event-bags-box/silver-box",
+    "group": "📦 CAJAS Y BOLSAS DE EVENTO",
+    "content": "Caja plateada 📦 Caja plateada Lista desplegable La Caja de Plata arroja x1 elemento aleatorio de la siguiente lista: Jewel of Chaos Jewel of Soul Jewel of Bless Talismán de la Suerte +1% Talismán de la Suerte +3% Talismán de la Suerte +5%"
+  },
+  {
+    "title": "Caja Dorada (Golden Box)",
+    "path": "/event-bags-box/golden-box",
+    "group": "📦 CAJAS Y BOLSAS DE EVENTO",
+    "content": "Caja Dorada 📦 Caja Dorada Lista desplegable La Caja Dorada arroja x1 elemento aleatorio de la siguiente lista: Jewel of Chaos Jewel of Soul Jewel of Bless Entrada al Castillo de Sangre x10 Entrada Plaza del Diablo x10 Boleto Kalima x10 Entrada al Templo de la Ilusión x10"
+  },
+  {
+    "title": "Caja de Zen",
+    "path": "/event-bags-box/zen-box",
+    "group": "📦 CAJAS Y BOLSAS DE EVENTO",
+    "content": "Zen Caja 💰 Zen Cajas Zen Las cajas son artículos especiales que otorgan una cantidad fija de Zen. Tipos disponibles 250M Zen Caja 500M Zen Caja 1B Zen Caja"
+  },
+  {
+    "title": "💥 Inicio - Jefes",
+    "path": "/bosses",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "💥 JEFES Kundun Selupan Medusa Pesadilla Erohim Élites Boss Battle Together Jefe mundial Jefe del Gran Mundo Núcleo Magriffy Lord Silvester Señor de Ferea Jefe Nix Dios de la Oscuridad"
+  },
+  {
+    "title": "Kundun",
+    "path": "/bosses/kundun",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Kundun 👑 Kundun (Jefe de Kalima 7) 📍 Ubicación Kalima 7 🚪 Acceso: Cómo ingresar a Kalima 7 Requisitos Mapa perdido (nivel más alto) (solo esta versión puede abrir Kalima 7) Pasos 1. Fragmentos de mapas perdidos de granja de monstruos normales. 2. Ve a Chaos Goblin (Noria) y combina fragmentos para crear un Mapa perdido . 3. Usa el Mapa Perdido para abrir un portal de Kalima . 4. Asegúrate de que sea el Mapa Perdido de nivel más alto para ingresar a Kalima 7 . > Consejo: Si el nivel de tu mapa es inferior, el portal abrirá un nivel de Kalima inferior en lugar de Kalima 7. ⚔️ Descripción general del jefe | Información | Detalles | | | | | Reaparecer | Cada \\ 12 horas después de la derrota | 🎁 Recompensas (al matar) Moneda garantizada 500 wCoins 10,000 Ruud Gota principal 15 elementos aleatorios (obtenidos del grupo desplegable a continuación) 📦 Grupo de entrega (elementos posibles) Joyas y cajas Jewel of Luck Jewel of Excellent Jewel of Socket Caja de maestría (Estándar) Caja de Maestría (Mayor) Joyas empaquetadas Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation Materiales para manualidades/pentagrama Asamblea del Talismán del Caos Semillas: Fuego, Agua, Hielo, Viento, Lightning, Tierra Esfera Semilla Nivel 5 Artefactos Fragmento de artefacto de araña tipo 2"
+  },
+  {
+    "title": "Selupan",
+    "path": "/bosses/selupan",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Selupan 🐍 Selupan (Jefe Raklion) Ubicación Sala del jefe de Raklion Tiempo de reaparición \\ 12 horas (aprox.) 🎁 Recompensas (al matar) Después de derrotar a Selupan, recibes: 500 wCoins 10,000 Ruud 5 elementos aleatorios (obtenidos del grupo desplegable a continuación) 📦 Grupo de entrega (elementos posibles) Elementos de mejora Cuerno de Fenrir Joyas empaquetadas: Bendición, Alma, Vida, Armonía, Caos, Piedra preciosa Cajas de dominio Caja de maestría (menor) — 1000 GP Ruud Caja de maestría (Estándar) — 5000 GP Ruud Caja de Maestría (Mayor) — 10,000 GP Ruud Armaduras y conjuntos (Varias clases) Conjunto Dark Devil: Yelmo, armadura, pantalones, guantes, botas, escudo Conjunto Lazy Wind: Yelmo, armadura, pantalones, guantes, botas, escudo Conjunto adhesivo: Yelmo, armadura, pantalones, guantes, botas, escudo Conjunto Hell Knight: Armadura, pantalones, guantes, botas, escudo Conjunto de ambición: Marca, Armadura, Pantalones, Guantes, Escudo Conjunto de súcubo: Yelmo, armadura, pantalones, guantes, botas, escudo Conjunto de Tigris: Yelmo, armadura, pantalones, botas Conjunto de calavera carmesí: Yelmo, armadura, pantalones, botas Conjunto Dragón Sangriento: Yelmo, Armadura, Pantalones Armas Personal de rencor Bastón milagroso Hoja sónica Explosión Compañero de Magmus Cuerno de Acero Arco angelical Ballesta del diablo Hoja de Asura Escudo del Caballero Mágico Rayo Invocar espíritu palo Garra de Pantera Garra devastadora"
+  },
+  {
+    "title": "Medusa",
+    "path": "/bosses/medusa",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Medusa 🐍 Medusa (Jefe del Pantano de la Calma) Medusa es un jefe de alto nivel que requiere equipo fuerte y trabajo en equipo. Derrótala para obtener recompensas monetarias y 5 artículos aleatorios de su grupo de botín. 📍 Ubicación Pantano de la Calma 🕒 Hora de reaparición \\ 24 horas después de la derrota (aprox.) 🎁 Recompensas (al matar) Cuando Medusa es derrotado, recibes: 1000 wCoins 20,000 Ruud 5 elementos aleatorios (obtenidos del grupo desplegable a continuación) 📦 Grupo de entrega (elementos posibles) Joyas y recursos Cuerno de Fenrir Joyas empaquetadas: Bendición, Alma, Vida, Armonía, Caos Caja de maestría (menor) — 1000 GP Ruud Caja de maestría (Estándar) — 5000 GP Ruud Caja de Maestría (Mayor) — 10,000 GP Ruud Piedra preciosa incluida Fragmento de artefacto de araña tipo 1 Runa elemental Entrega de equipos únicos (conjuntos y armas) Conjunto Dark Devil: Yelmo, armadura, pantalones, guantes, botas, escudo Armas: Bastón de rencor, Bastón milagroso Conjunto Lazy Wind: Yelmo, armadura, pantalones, guantes, botas, escudo Armas: Sonic Blade, Blast Break, Magmus Peer, Cuerno de Acero Conjunto adhesivo: Yelmo, armadura, pantalones, guantes, botas Escudos: Escudo del Señor de la Luz Armas: Arco angelical, Ballesta diabólica Conjunto Hell Knight: Armadura, pantalones, guantes, botas Armas: Espada Asura, Escudo de Caballero Mágico Conjunto de ambición: Marca, Armadura, Pantalones, Guantes, Escudo Armas: Rayo Conjunto de súcubo: Yelmo, armadura, pantalones, guantes, botas Armas: Invocar Spirit Stick Conjunto de Tigris: Yelmo, armadura, pantalones, botas Armas: Garra de Pantera Conjunto de calavera carmesí: Yelmo, armadura, pantalones, botas Armas: Garra devastadora Conjunto Dragón Sangriento: Yelmo, Armadura, Pantalones"
+  },
+  {
+    "title": "Nightmare",
+    "path": "/bosses/nightmare",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Nightmare 🌑 Nightmare (Jefe Kanturu) Nightmare es un jefe final en Kanturu , diseñado como una pelea grupal de alta dificultad. Espere un daño fuerte, una defensa fuerte y súbditos convocados. 📍 Ubicación Kanturu El acceso es a través de la Puerta Nightmare dentro de la Torre de Refinería Kanturu 🔥 Cómo convocar a Nightmare 1. Ingrese a la Torre de la Refinería Kanturu con un grupo. 2. Completa las etapas preliminares dentro de la Refinería. 3. Después de completar las etapas, activa la puerta Nightmare para ingresar a la pelea del jefe. ⚔️ Notas de batalla Minion Waves: Nightmare invoca poderosos súbditos durante la pelea. Alta defensa: Brinda un fuerte DPS + curación/apoyo confiable. El juego en equipo importa: concentra a los súbditos rápidamente y luego regresa con el jefe. 🎁 Recompensas (al matar) Después de derrotar a Nightmare, recibes: 500 wCoins 10,000 Ruud 6 artículos excelentes aleatorios (grupo de primer nivel de la temporada 6)"
+  },
+  {
+    "title": "Erohim",
+    "path": "/bosses/erohim",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Erohim 👹 Erohim (Jefe de la Tierra de las Pruebas) Erohim es un jefe de alto nivel con fuertes recompensas, pero el acceso está restringido a la alianza de propietarios del castillo. 📍 Ubicación Tierra de pruebas 🔐Requisitos de Acceso Land of Trials solo está disponible para la alianza gobernante de Castle Siege . Solo pueden ingresar miembros del gremio de la alianza gobernante. Si tu gremio no es dueño del castillo, debes aliarte con el gremio gobernante o ganar el próximo Castle Siege para obtener acceso. 🎁 Recompensas (por muerte) Recibes: 1000 wCoins 50.000 Ruud 15 elementos aleatorios (obtenidos del grupo desplegable a continuación) 📦 Grupo de entrega (elementos posibles) Joyas Jewel of Luck Jewel of Excellent Jewel of Socket Joya de Pleno Joya de Nivel Cajas de dominio Caja de Maestría (Menor) Caja de Maestría (Estándar) Joyas empaquetadas Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation Talismanes Asamblea Talismán del Caos (x2) Talismán de la Suerte (x2) Materiales Runa elemental Fragmento de artefacto de araña tipo 1 Fragmento de artefacto de araña tipo 2 Fragmento de artefacto de araña tipo 3 Fragmento de artefacto de araña tipo 4 Fragmento de artefacto de araña tipo 5"
+  },
+  {
+    "title": "Monstruos Elites",
+    "path": "/bosses/elites",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Élites ⭐ Guía de monstruos de élite Los monstruos de élite son objetivos de invasión de alto valor que recompensan wCoins , Puntos de caza , Ruud y botín adicional . 📍 Mapas de invasión de élite y recompensas (por muerte) | Mapa de invasión | Monstruos de élite | Recompensa por muerte | | | | | | \\[Invasión] Templo de Arenil | Ogro del templo, Gramlin del templo, Gárgola del templo | 10 wCoins / 60 HP / 300 Ruud | | \\[Invasión] Antiguo Kethotum | Viejo licántropo carmesí, Viejo Minos carmesí, Vieja arpía carmesí | 20 wCoins / 70 HP / 400 Ruud | | \\[Invasión] Kanturu Underground | (Élite) Bajo Persona, (Élite) Bajo Twin Tail, (Élite) Bajo Dread Fear | 30 wCoins / 80 HP / 500 Ruud | | \\[Invasión] Ignis Vulcanus | Gladiador de magma, Gancho de magma, Chamán de magma | 40 wCoins / 90 HP / 600 Ruud | | \\[Invasión] Tarkan sangriento | Mutante Sangriento, Lobo Sangriento de Sangre, Caballero Rayo Sangriento, Tantalos Sangrientos | 50 wCoins / 100 HP / 700 Ruud | | \\[Invasión] Isla Tormenta | Guardia de Tormenta, Segador de Tormenta, Demonio de Tormenta | 60 wCoins / 110 HP / 800 Ruud || \\[Invasión] Karutan retorcido | Cripta retorcida, Gollock retorcido, Condra retorcida | 70 wCoins / 120 HP / 900 Ruud | | \\[Invasión] Kardamahal Underground | Espada del diablo, Guadaña del diablo, Hechicero del diablo | 80 wCoins / 130 HP / 1000 Ruud | | \\[Invasión] Pantano de la Destrucción | Sapi Reina de la Destrucción, Maestro de las Sombras de la Destrucción, Nepin de la Destrucción | 90 wCoins / 140 HP / 1100 Ruud | | \\[Invasión] Templo de Aquilas | Guerrero de Aquilas, Artillero de Aquilas, Mago de Aquilas | 100 wCoins / 150 HP / 1200 Ruud | > Nota del Templo de Aquilas: Esta invasión genera monstruos después de la muerte cada 2 horas . 🎁 Botín adicional (todos los monstruos de élite) Cada muerte de Elite también arroja 3–4 elementos aleatorios de este grupo: Jewel of Bless Jewel of Soul Jewel of Life Jewel of Creation Jewel of Chaos Rama de flor de cerezo dorada 💡 Consejos agrícolas de élite Rotar mapas: las élites reaparecen cada 2 horas , así que alterna las ubicaciones para evitar tiempos de inactividad. Granja con tu gremio: muertes más rápidas, rutas más seguras, mejor control de las áreas de generación. Acumular recursos: la agricultura de élite constante es una de las mejores formas de acumular wCoins / Ruud / puntos de caza con el tiempo."
+  },
+  {
+    "title": "Batalla de Jefes en Grupo",
+    "path": "/bosses/boss-battle-together",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Batalla de jefes juntos 👥 Boss Battle Together (BBT) — Guía BBT es un evento de jefes cooperativo donde los jugadores se unen para derrotar a jefes poderosos y ganar recompensas de alto valor. 🎫 Cómo unirse (Boleto) Información de entradas Nombre del boleto: Boleto de batalla contra jefes Comprar en: NPC Caren La Camarera Ubicación: Ciudad de Lorencia Pasos 1. Ve a Lorencia y encuentra a Caren The Barmaid . 2. Compra el Boleto de batalla contra el jefe . 3. Usa el ticket para participar en Boss Battle Together . ⚔️ Resumen del evento Lucha contra una serie de jefes fuertes con otros jugadores. El trabajo en equipo es importante: aporta daño y apoyo para eliminarlo más rápido. 🎁 Recompensas (en BBT Boss Kill) Recompensas garantizadas 1000 wCoins 20,000 Ruud Gota principal 15 elementos aleatorios (obtenidos del grupo desplegable a continuación) 📦 Grupo de entrega (elementos posibles) Joyas Jewel of Luck Jewel of Excellent Jewel of Socket Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation Cajas de dominio Caja de Maestría (Mayor) Caja de Maestría (Estándar) Otros artículos valiosos Asamblea del Talismán del Caos Semilla (Fuego) Semilla (Agua) Semilla (Hielo) Semilla (Viento) Semilla (Lightning) Semilla (Tierra) Esfera Semilla Nivel 5 Runa elemental Fragmento de Mithril"
+  },
+  {
+    "title": "Jefe del Mundo (World Boss)",
+    "path": "/bosses/world-boss",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Jefe Mundial 🌍 Jefes Mundiales (WB) ✅ Cómo funcionan las recompensas Cada muerte de World Boss otorga: 250 wCoins 10,000 Ruud 15 elementos aleatorios (del grupo desplegable de jefes mundiales a continuación) 📍 Ubicaciones de jefes mundiales | Jefe mundial | Ubicación | | | | | \\[WB] General Esmeralda | Atlans | | \\[WB] Maestro de avalanchas | Karutan 2 | | \\[WB] Asesino de fuego | Torre perdida | | \\[WB] Señor Sombra | Elbelandia | | \\[WB] Señor de las Tinieblas | Tarkan sangriento | | \\[WB] Toro demonio | Antiguo cetotum | | \\[WB] Gigante Hydra | Abismo Atlans | | \\[WB] Demonio Gladiador | Lorencia | | \\[WB] Tigre salvaje | Devías | | \\[WB] Rey Hielo | Raklión | 🎁 Grupo de entrega de jefes mundiales (15 elementos aleatorios) Joyas Jewel of Luck Jewel of Excellent Jewel of Socket Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation Cajas de dominio Caja de Maestría (Estándar) Caja de Maestría (Mayor) talismán Asamblea del Talismán del Caos Semillas Semilla (Fuego) Semilla (Agua) Semilla (Hielo) Semilla (Viento) Semilla (Lightning) Semilla (Tierra) Esfera de semillas Esfera Semilla Nivel 5 Cristales y fragmentos Fragmento de Mithril Runa elemental Piedra de mejora de artefacto"
+  },
+  {
+    "title": "Gran Jefe del Mundo",
+    "path": "/bosses/grand-world-boss",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Gran Jefe Mundial 🌍 Guía del Gran Jefe Mundial Un Grand World Boss aparece diariamente en un mapa específico. Derrótalo para ganar: 1000 wCoins 20,000 Ruud 20 artículos aleatorios (del grupo de recompensas a continuación) 🗓️ Horario del gran jefe mundial (diario) | Día | Mapa | Jefe | | | | | | lunes | Pantano de la Paz | \\[Gran WB] Euríale | | Martes | Pantano de la Oscuridad | \\[Gran WB] Enlil | | miércoles | Templo Arenil | \\[Gran WB] Enki | | jueves | Mazmorra profunda | \\[Gran BM] Ninhursag | | viernes | Metro de Kanturu | \\[Gran WB] Guardia Infernal | | Sábado | Isla Tormenta | \\[Gran WB] Gárgola | | domingo | Vulcano | \\[Gran WB] Abominación | 🎁 Fondo de recompensas de Grand World Boss Cada muerte otorga 20 elementos aleatorios de este grupo: Joyas de alto nivel Joya de Pleno Joya de Nivel Joya de Adicional Jewel of Luck Jewel of Excellent Jewel of Socket Evolución y materiales de elaboración Piedra de mejora de artefacto Piedra de la evolución Secrominicón completo Uriel Pluma Cajas de dominio Caja de Maestría (Menor) Caja de Maestría (Estándar) Caja de Maestría (Mayor) Joyas empaquetadas Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation Talismanes y semillas Asamblea del Talismán del Caos Semilla (Fuego) Semilla (Agua) Semilla (Hielo) Semilla (Viento) Semilla (Lightning) Semilla (Tierra) Esfera Semilla Nivel 5 Fragmentos raros y entradas Huevo de Muun Emblema del pentagrama Boleto de tierra agrícola Fragmento de la Resurrección"
+  },
+  {
+    "title": "Core Magriffy",
+    "path": "/bosses/core-magriffy",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Core Magriffy 🐉 Core Magriffy Invasión (Nars) Horario Todos los martes Ubicación Nars 🎁 Recompensas (al matar) Derrotar a Core Magriffy otorga: 1000 wCoins 20,000 Ruud 15 artículos aleatorios (del grupo desplegable a continuación) 📦 Grupo de entrega (15 elementos aleatorios) Joyas Jewel of Luck Jewel of Excellent Jewel of Socket Cajas de dominio Caja de Maestría (Estándar) Caja de Maestría (Mayor) Joyas empaquetadas Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation Talismanes Asamblea del Talismán del Caos Semillas y esfera Semilla (Fuego) Semilla (Agua) Semilla (Hielo) Semilla (Viento) Semilla (Lightning) Semilla (Tierra) Esfera Semilla Nivel 5 Artículos adicionales Runa elemental Fragmento de artefacto de araña tipo 1 Fragmento de artefacto de araña tipo 2 Fragmento de artefacto de araña tipo 3 Fragmento de artefacto de araña tipo 4 Fragmento de artefacto de araña tipo 5"
+  },
+  {
+    "title": "Lord Silvester",
+    "path": "/bosses/lord-silvester",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Lord Silvester 🗻 Lord Silvester Invasión (Montaña Uruk) Horario Todos los lunes Ubicación Montaña Uruk 🎁 Recompensas (al matar) Derrotar a Lord Silvester otorga: 1000 wCoins 20,000 Ruud 15 artículos aleatorios (del grupo desplegable a continuación) 📦 Grupo de entrega (15 elementos aleatorios) Joyas Jewel of Luck Jewel of Excellent Jewel of Socket Cajas de dominio Caja de Maestría (Estándar) Caja de Maestría (Mayor) Joyas empaquetadas Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation talismán Asamblea del Talismán del Caos Semillas y esfera Semilla (Fuego) Semilla (Agua) Semilla (Hielo) Semilla (Viento) Semilla (Lightning) Semilla (Tierra) Esfera Semilla Nivel 5 Artículos adicionales Runa elemental Fragmento de artefacto de araña tipo 1 Fragmento de artefacto de araña tipo 2 Fragmento de artefacto de araña tipo 3 Fragmento de artefacto de araña tipo 4 Fragmento de artefacto de araña tipo 5"
+  },
+  {
+    "title": "Lord of Ferea",
+    "path": "/bosses/lord-of-ferea",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Señor de Ferea 🌿 Lord of Ferea Invasión (Ferea) Horario Todos los viernes Ubicación Ferea 🎁 Recompensas (al matar) Derrotar a Lord of Ferea otorga: 1000 wCoins 20,000 Ruud 15 artículos aleatorios (del grupo desplegable a continuación) 📦 Grupo de entrega (15 elementos aleatorios) Joyas Jewel of Luck Jewel of Excellent Jewel of Socket Cajas de dominio Caja de Maestría (Estándar) Caja de Maestría (Mayor) Joyas empaquetadas Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation Talismán Asamblea del Talismán del Caos Semillas y esfera Semilla (Fuego) Semilla (Agua) Semilla (Hielo) Semilla (Viento) Semilla (Lightning) Semilla (Tierra) Esfera Semilla Nivel 5 Artículos adicionales Runa elemental Fragmento de artefacto de araña tipo 1 Fragmento de artefacto de araña tipo 2 Fragmento de artefacto de araña tipo 3 Fragmento de artefacto de araña tipo 4 Fragmento de artefacto de araña tipo 5"
+  },
+  {
+    "title": "Boss Nix",
+    "path": "/bosses/boss-nix",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "Boss Nix ❄️ Boss Nix Invasión (Lago Nixie) Horario Todos los jueves Ubicación Lago Nixie 🎁 Recompensas (al matar) Derrotar a Boss Nix otorga: 1000 wCoins 20,000 Ruud 15 artículos aleatorios (del grupo desplegable a continuación) 📦 Grupo de entrega (15 elementos aleatorios) Joyas Jewel of Luck Jewel of Excellent Jewel of Socket Cajas de dominio Caja de Maestría (Estándar) Caja de Maestría (Mayor) Joyas empaquetadas Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation talismán Asamblea del Talismán del Caos Semillas y esfera Semilla (Fuego) Semilla (Agua) Semilla (Hielo) Semilla (Viento) Semilla (Lightning) Semilla (Tierra) Esfera Semilla Nivel 5 Artículos adicionales Runa elemental Fragmento de artefacto de araña tipo 1 Fragmento de artefacto de araña tipo 2 Fragmento de artefacto de araña tipo 3 Fragmento de artefacto de araña tipo 4 Fragmento de artefacto de araña tipo 5"
+  },
+  {
+    "title": "God of Darkness",
+    "path": "/bosses/god-of-darkness",
+    "group": "💥 JEFES (BOSSES)",
+    "content": "God of Darkness 🌑 God of Darkness Invasión (Pantano de la Oscuridad) Horario Todos los miércoles Ubicación Pantano de la Oscuridad 🎁 Recompensas (al matar) Derrotar a God of Darkness otorga: 1000 wCoins 20,000 Ruud 15 artículos aleatorios (del grupo desplegable a continuación) 📦 Grupo de entrega (15 elementos aleatorios) Joyas Jewel of Luck Jewel of Excellent Jewel of Socket Cajas de dominio Caja de Maestría (Estándar) Caja de Maestría (Mayor) Joyas empaquetadas Incluido Jewel of Bless Incluido Jewel of Soul Incluido Jewel of Life Incluido Jewel of Harmony Incluido Jewel of Chaos Incluido Jewel of Creation talismán Asamblea del Talismán del Caos Semillas y esfera Semilla (Fuego) Semilla (Agua) Semilla (Hielo) Semilla (Viento) Semilla (Lightning) Semilla (Tierra) Esfera Semilla Nivel 5 Artículos adicionales Runa elemental Fragmento de artefacto de araña tipo 1 Fragmento de artefacto de araña tipo 2 Fragmento de artefacto de araña tipo 3 Fragmento de artefacto de araña tipo 4 Fragmento de artefacto de araña tipo 5"
+  },
+  {
+    "title": "🧪 Inicio - Máquina de Caos",
+    "path": "/chaos-mix",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🧪 MEZCLA DEL CAOS La sección Guía de mezcla del caos sirve como referencia completa para crear objetos usando la Máquina del Caos. Chaos Machine es una característica poderosa donde los jugadores pueden combinar elementos y materiales para crear equipos avanzados, alas y otros elementos de alto valor. Aquí hay una descripción general de lo que los jugadores encontrarán en esta guía: Recetas de elaboración: Las recetas detalladas muestran los materiales y elementos exactos necesarios para cada tipo de mezcla, como la creación de Alas , la elaboración de Mascotas , Mejoras de artículos y Equipo de alto nivel . Cada receta describe los materiales, el costo de Zen y ​​las tasas de éxito, lo que facilita la preparación para cualquier intento de mezcla. Tasas de éxito y consejos: Cada combinación tiene una tasa de éxito única, que puede variar según los tipos y niveles de elementos. La guía explica estas probabilidades y ofrece consejos para mejorar las posibilidades de elaboración o minimizar el riesgo de falla. Se proporciona información especial para mezclas de nivel superior , que a menudo tienen tasas de éxito más bajas pero producen resultados potentes. Tipos de mezclas del caos: Aprende sobre los diferentes tipos de mezclas, desde la creación de armas del caos básica hasta elementos más avanzados como Alas de nivel 3 y Enchufes . Cada tipo de combinación tiene requisitos únicos y resultados potenciales, y la guía explica qué elementos son elegibles y cómo optimizar los recursos. Combinaciones y eventos avanzados: Para los jugadores que buscan elementos raros, la guía cubre combinaciones avanzadas y elementos de eventos especiales que se pueden crear durante ciertos momentos o con materiales de eventos específicos. El Guía de mezcla del caos empodera a los jugadores para crear aprovechar al máximo sus recursos, comprender las probabilidades de éxito y navegar con confianza en el proceso de creación para obtener los elementos más poderosos del juego."
+  },
+  {
+    "title": "🔥 Artefactos",
+    "path": "/chaos-mix/artifacts",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🔥 Artefactos Puedes crear artefactos y recibir de 1 a 5 tipos de artefactos aleatorios .\\ Crear un artefacto para +15 ofrece las mejores opciones . Mire el vídeo a continuación para ver cómo funciona la elaboración."
+  },
+  {
+    "title": "🔥 Sistema de Pentagramas",
+    "path": "/chaos-mix/pentagrams-system",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🔥 Sistema de Pentagramas Artesanía de mitril Errtel Craft Actualizar Errtel Configuración de Pentagrama Errtel Actualización de Pentagrama"
+  },
+  {
+    "title": "Creación de Mithril",
+    "path": "/chaos-mix/pentagrams-system/mithril-craft",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "Artesanía de mitril"
+  },
+  {
+    "title": "Creación de Errtels",
+    "path": "/chaos-mix/pentagrams-system/errtel-craft",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "Errtel Craft"
+  },
+  {
+    "title": "Subir Nivel de Errtels",
+    "path": "/chaos-mix/pentagrams-system/upgrade-errtel",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "Actualizar Errtel"
+  },
+  {
+    "title": "Configuración de Pentagrama",
+    "path": "/chaos-mix/pentagrams-system/pentagram-errtel-setup",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "Configuración de Pentagrama Errtel"
+  },
+  {
+    "title": "Mejorar Pentagramas",
+    "path": "/chaos-mix/pentagrams-system/pentagram-upgrade",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "Actualización de pentagrama 🔷 Actualización de Pentagrama (Rango 1 → Rango 2 → Rango 3) Mejora tu Pentagrama clasificándolo a través del sistema de mezcla. Cada actualización requiere un Pentagrama COMPLETO del rango actual más materiales. 🟦 Mejora al rango 2 ✅ Artículos requeridos | Requisito | Cantidad | | | | | Pentagrama de rango 1 (construcción completa) | 1 | | Emblema del pentagrama | 1 | | Jewel of Creation | 30 | | Jewel of Soul | 50 | | Jewel of Bless | 50 | 🟪 Mejora al rango 3 ✅ Artículos requeridos | Requisito | Cantidad | | | | | Pentagrama de rango 2 (construcción completa) | 1 | | Emblema del pentagrama | 1 | | Jewel of Creation | 60 | | Jewel of Soul | 100 | | Jewel of Bless | 100 |"
+  },
+  {
+    "title": "🔥 Misiones y Creación de Aros",
+    "path": "/chaos-mix/earrings-quests-and-crafting",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🔥 Misiones y elaboración de pendientes Este video muestra dónde comenzar la línea de misiones de Pendientes y cómo progresar a través de las 8 misiones de NPC (Misión 1 → 8 ). En este video solo muestro la elaboración de Misión 1 y Misión 2 como ejemplo. En el juego puedes ver cada misión para ver cuántos recursos necesitarás para completarla."
+  },
+  {
+    "title": "🛡️ Armaduras Mastery (Sets)",
+    "path": "/chaos-mix/mastery-set-armors",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🛡️ Conjunto de armaduras de dominio • Alma del héroe antiguo • Bloodangel Establecer • Darkangel Establecer • Holyangel Establecer • Awakening Establecer • Blue Eye Establecer • Silver Heart Establecer • Manticore Establecer • Brilliant Establecer • Apocalypse Establecer • Lightning Establecer 🔥 Temple Guard Establecer 🔥 Imperial Establecer"
+  },
+  {
+    "title": "• Set Bloodangel",
+    "path": "/chaos-mix/mastery-set-armors/bloodangel-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Bloodangel Set"
+  },
+  {
+    "title": "• Set Darkangel",
+    "path": "/chaos-mix/mastery-set-armors/darkangel-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Darkangel Set"
+  },
+  {
+    "title": "• Set Holyangel",
+    "path": "/chaos-mix/mastery-set-armors/holyangel-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Holyangel Set"
+  },
+  {
+    "title": "• Set Awakening",
+    "path": "/chaos-mix/mastery-set-armors/awakening-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Awakening Set"
+  },
+  {
+    "title": "• Set Blue Eye",
+    "path": "/chaos-mix/mastery-set-armors/blue-eye-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Blue Eye Set"
+  },
+  {
+    "title": "• Set Silver Heart",
+    "path": "/chaos-mix/mastery-set-armors/silver-heart-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Silver Heart Set"
+  },
+  {
+    "title": "• Set Manticore",
+    "path": "/chaos-mix/mastery-set-armors/manticore-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Manticore Set"
+  },
+  {
+    "title": "• Set Brilliant",
+    "path": "/chaos-mix/mastery-set-armors/brilliant-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Brilliant Set"
+  },
+  {
+    "title": "• Set Apocalypse",
+    "path": "/chaos-mix/mastery-set-armors/apocalypse-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Apocalypse Set"
+  },
+  {
+    "title": "• Set Lightning",
+    "path": "/chaos-mix/mastery-set-armors/lightning-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Lightning Set"
+  },
+  {
+    "title": "🔥 Set Temple Guard",
+    "path": "/chaos-mix/mastery-set-armors/temple-guard-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🔥 Temple Guard Set"
+  },
+  {
+    "title": "🔥 Set Imperial",
+    "path": "/chaos-mix/mastery-set-armors/imperial-set",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🔥 Imperial Set"
+  },
+  {
+    "title": "⚔️ Armas Mastery",
+    "path": "/chaos-mix/mastery-weapons",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "⚔️ Dominio de armas • Darkangel Arma • Holyangel Arma • Alma Awakening Arma • Blue Eye Arma • Silver Heart Arma • Manticore Arma • Brilliant Arma • Apocalypse Arma • Lightning Arma 🔥 Temple Guard Arma 🔥 Imperial Arma"
+  },
+  {
+    "title": "• Arma Darkangel",
+    "path": "/chaos-mix/mastery-weapons/darkangel-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Darkangel Weapon"
+  },
+  {
+    "title": "• Arma Holyangel",
+    "path": "/chaos-mix/mastery-weapons/holyangel-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Holyangel Weapon"
+  },
+  {
+    "title": "• Arma Awakening",
+    "path": "/chaos-mix/mastery-weapons/soul-awakening-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Alma Awakening Weapon"
+  },
+  {
+    "title": "• Arma Blue Eye",
+    "path": "/chaos-mix/mastery-weapons/blue-eye-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Blue Eye Weapon"
+  },
+  {
+    "title": "• Arma Silver Heart",
+    "path": "/chaos-mix/mastery-weapons/silver-heart-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Silver Heart Weapon"
+  },
+  {
+    "title": "• Arma Manticore",
+    "path": "/chaos-mix/mastery-weapons/manticore-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Manticore Weapon"
+  },
+  {
+    "title": "• Arma Brilliant",
+    "path": "/chaos-mix/mastery-weapons/brilliant-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Brilliant Weapon"
+  },
+  {
+    "title": "• Arma Apocalypse",
+    "path": "/chaos-mix/mastery-weapons/apocalypse-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Apocalypse Weapon"
+  },
+  {
+    "title": "• Arma Lightning",
+    "path": "/chaos-mix/mastery-weapons/lightning-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Lightning Weapon"
+  },
+  {
+    "title": "🔥 Arma Temple Guard",
+    "path": "/chaos-mix/mastery-weapons/temple-guard-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🔥 Temple Guard Weapon"
+  },
+  {
+    "title": "🔥 Arma Imperial",
+    "path": "/chaos-mix/mastery-weapons/imperial-weapon",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🔥 Imperial Weapon"
+  },
+  {
+    "title": "Alas (Wings)",
+    "path": "/chaos-mix/wings",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "alas 🪽 GUÍA DE ALAS: ¡DESBLOQUEA TU VERDADERO PODER! 🪽 ¡Bienvenido a la sección Alitas ! Aquí encontrarás todas las guías esenciales para crear cada nivel de ala, desde las 1.ª ala hasta las poderosas 5.ª ala . Descubre cada paso del viaje para forjar estos poderosos objetos, aprende los materiales necesarios y domina los procesos para elevar las habilidades y el estilo de tu personaje. Ya sea que tu objetivo sea volar con lo básico o alcanzar la cima de la creación de alas, esta guía será tu hoja de ruta definitiva."
+  },
+  {
+    "title": "• Alas de 1er Grado (1st)",
+    "path": "/chaos-mix/wings/1st-wings",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Primeras alas"
+  },
+  {
+    "title": "• Alas de 2do Grado (2nd)",
+    "path": "/chaos-mix/wings/2nd-wings",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• 2.ª alas"
+  },
+  {
+    "title": "• Alas de Grado 2.5",
+    "path": "/chaos-mix/wings/2.5-wings",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• 2,5 alas"
+  },
+  {
+    "title": "• Alas de 3er Grado (3rd)",
+    "path": "/chaos-mix/wings/3rd-wing",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• Tercera ala"
+  },
+  {
+    "title": "• Alas de 4to Grado (4th)",
+    "path": "/chaos-mix/wings/4th-wing",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "• 4ta ala"
+  },
+  {
+    "title": "Creación de Alas de 5to Grado",
+    "path": "/chaos-mix/wings/5th-wings-creation-guide",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "Quinta guía de creación de alas Esta guía explica todos los pasos necesarios para crear 5th Wings , incluidos los materiales necesarios, la combinación de reliquias, las tasas de éxito y la mezcla final. 🧪 Artículos necesarios para la reliquia de la quinta ala Para crear la Reliquia del 5ta Ala , debes reunir los siguientes materiales: 4ta ala (+13, 4+ opciones) 100× Jewel of Bless 100× Jewel of Soul 100× Jewel of Creation 100× Jewel of Chaos 100× emblemas dorados 100× Uriel Plumas 15.000.000 Zen | Nombre del artículo | Imagen del artículo | | : : | : : | | Reliquia del 5ta ala ( Tasa de éxito del 100%) | | 🛠 Combinación de quinta ala La Quinta Ala no tiene la opción Suerte. 🔥 Mezcla final de la quinta ala: elementos necesarios Para crear la 5ta Ala +0 (tipo de clase, opciones aleatorias, opción de gema de vida aleatoria), necesitas: Reliquia del ala 5 20.000.000 Zen ⭐ Tasa de éxito | Artículo usado | Tasa de éxito | | | | | Mezcla básica | 34% | | + Talismán de la Suerte | +10% (Total 44% ) | > ⚠️ El Talismán de la Suerte es opcional, pero muy recomendable. 🎉 Quinta ala aleatoria (Nivel 5) Todas las 5.ª alas vienen con las siguientes bonificaciones globales si son +15: 🛡 Estadísticas y bonificaciones de la quinta ala Daño adicional de maestría: +3% Defensa: +2730 Estas bonificaciones se aplican a todas las clases independientemente del tipo de ala. Si la mezcla falla : Todos los materiales son destruidos. 🖼️ Galería de la Quinta Ala A continuación puede obtener una vista previa de todas las alas de nivel 5 disponibles en Global.MuOnline. Cada clase recibe un diseño único, pero las bonificaciones son idénticas para todas. | Dark Wizard | Alas de la virtud | !Wings of Virtue.png | | : : | : : | | | Dark Knight | Alas de destrucción | !Wings of Destruction.png | | Elfo | alas de fantasía | !wings of fantasy.png | | gladiador mágico | alas de castigo | !wings of punishment.png | | señor oscuro | Capa de Youngdo | !Youngdos Cloak.png | | Summoner | alas de barrera | !wings of barrier.png | | Rage Fighter | Capa de juramento | !Cloak of Oath.png |"
+  },
+  {
+    "title": "Núcleo de Alas de 5to Grado (Core)",
+    "path": "/chaos-mix/wings/5th-wings-core",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "5to núcleo de alas"
+  },
+  {
+    "title": "Creación de Alas de 6to Grado",
+    "path": "/chaos-mix/wings/6th-wings-creation-guide",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "6ta Guía de creación de alas Crear 6th Wings en Global.MuOnline es un proceso de elaboración del final del juego que requiere materiales raros.\\ Esta mezcla tiene una tasa de éxito base del 20 % , que se puede aumentar con un Talismán de la suerte . ⭐ Tasa de éxito | Artículo usado | Tasa de éxito | | | | | Mezcla básica | 20% | | + Talismán de la Suerte | +10% (Total 30% ) | > ⚠️ El Talismán de la Suerte es opcional, pero muy recomendable. 🧪 Materiales de mezcla requeridos Para intentar el 6th Wings Mix, debes tener lo siguiente: Elementos obligatorios 1x Ala Nivel 5 (+15 +28) 1275x Caos 50x Joya del Pleno 50x Jewel of Excellent 1275x Jewel of Life 100x Cresta Dorada 100x Uriel Pluma Artículo opcional 1x Talismán de la Suerte (añade +10% de éxito) 🏺 Dónde mezclar La mezcla se realiza en la máquina Chaos Goblin \\ (Noria → Goblin NPC). 🎁 Resultado de la mezcla Si la mezcla es exitosa , recibirás: 🎉 Sexta alas aleatorias (Nivel 6) Todas las 6.ª Alas vienen con las siguientes bonificaciones globales si son +15: 🛡 Estadísticas y bonificaciones de la sexta ala Daño adicional de maestría: +50% Defensa: +3645 Aumento de daño: +1% Absorber daño recibido: +1% Estas bonificaciones se aplican a todas las clases independientemente del tipo de ala. Si la mezcla falla : Todos los materiales son destruidos. Las alas de nivel 5 también se pierden. 📌 Consejos para jugadores > ⭐ Utilice siempre Talismán de la Suerte para obtener mejores resultados\\ > ⭐ Joyas Farm Chaos & Life diariamente\\ > ⭐ Crestas doradas y Uriel Plumas que caen desde Farm Land, Battle Pass, Lucky Wheel o LOT. 🖼️ Galería 6ta AlasA continuación puede obtener una vista previa de todas las alas de nivel 6 disponibles en Global.MuOnline.\\ Cada clase recibe un diseño único, pero las bonificaciones son idénticas para todas. | Nombres y Clase | Imágenes | | : : | : : | | Alas de Cataclysum (Blade Master) | | | Alas de Eternia (Grand Master) | | | Wings of Chaosflare (Dual Master) | || Alas de flor de luz de luna (High Elf) | | | Alas del Eclipse Arcano (Dimension Master) | | | Manto del Juicio Divino (Lord Emperor) | | | Capa de Titán Interno (Fist Master) | |"
+  },
+  {
+    "title": "🗡️ Armas Blessed Divine",
+    "path": "/chaos-mix/blessed-divine-weapons",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🗡️ Blessed Divine Weapons"
+  },
+  {
+    "title": "🐉 Mascotas y Monturas Guardian",
+    "path": "/chaos-mix/guardian-mount-pets",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🐉 Mascotas del Monte Guardián 🐲 DISATA A LAS BESTIAS: ¡GRANDES MASCOTAS DE MONTAJE PARA OBTENER EL MÁXIMO PODER! 🐲 ¿Estás listo para dominar como nunca antes? Las Great Mount Pets están aquí, cada una diseñada para aumentar el poder de tu personaje a alturas legendarias. Estas no son sólo monturas: son tus feroces aliados en el campo de batalla, forjados a través de habilidad y determinación. Desde el poder espectral del Ghost Horse hasta el poder escalofriante del Ice Dragon , la fuerza aplastante del Pierce Ryan Lion y la fuerza radiante del Shining Tail , cada montura ofrece un poder inigualable. ¡Invoca a Ur y Leviathan para estar por encima de todos los enemigos! Forja tu camino hacia la grandeza: estas poderosas monturas no son sólo símbolos de poder; ellos son poder. ¿Tienes lo necesario para crear, domesticar y manejar estas bestias legendarias? ¡Que comiencen las batallas! 🐉💥\\ \\ 1\\. Elaboración Ghost Horse: Sello de Escudo Fantasmal 10 Fragmento de Resurrección 10 Jewel of Bless 10 Jewel of Soul 1 Caos 1 Jewel of Creation 2. Creación de Ghost Horse a Ice Dragon: 1 Ghost Horse 1 Sello de Ice Dragon 20 Jewel of Bless 20 Jewel of Soul 1 Jewel of Chaos 1 Jewel of Creation 3. Creación de Ice Dragon a Pierce Ryan Lion (raro): 3 Ice Dragon 4. Creación de Pierce Ryan Lion (raro) a Shining Tail: 1 Pierce Ryan Lion (raro) Sello de Shining Tail 30 Jewel of Bless 30 Jewel of Soul 1 Jewel of Chaos 1 Jewel of Creation 5. Elaboración de Shining Tail a Shining Tail (raro): 3 Shining Tail 6. Creación de Shining Tail (raro) a Ur: 1 Shining Tail (raro) 1 Sello de Ur 30 Jewel of Bless 30 Jewel of Soul 1 Jewel of Chaos 1 Jewel of Creation 7. Elaboración de Ur a Ur (raro): 3 Ur 8. Creación de Ur (raro) a Leviathan: 1 Ur (raro) 1 Sello de Leviathan 30 Jewel of Bless 30 Jewel of Soul 1 Jewel of Chaos 1 Jewel of Creation"
+  },
+  {
+    "title": "🐺 Fenrir Dorado",
+    "path": "/chaos-mix/gold-fenrir",
+    "group": "🧪 COMBINACIONES DEL CAOS",
+    "content": "🐺 Gold Fenrir 🐺 Elaboración Gold Fenrir ✅ Materiales Requeridos | Artículo | Cantidad | | | : | | Azul Fenrir o Negro Fenrir | 1 | | Jewel of Bless Paquete | 10 | | Jewel of Soul Paquete | 10 | | Jewel of Life Paquete | 10 | | Jewel of Chaos | 1 | | Jewel of Creation | 1 | | Zen | 100.000.000 | 🎯 Resultado Gold Fenrir 📌 Tasa de éxito 100%"
+  },
+  {
+    "title": "⚔️ Inicio - Eventos PvP",
+    "path": "/pvp-events",
+    "group": "⚔️ EVENTOS PVP",
+    "content": "⚔️ EVENTOS JcJ 🐼 Pandora ⚔️ Todos contra todos Conquista mapas con Guild"
+  },
+  {
+    "title": "🐼 Pandora",
+    "path": "/pvp-events/pandora",
+    "group": "⚔️ EVENTOS PVP",
+    "content": "🐼 Pandora El evento Pandora Box es un desafío de supervivencia PvP completo. Un jugador se convierte en el objetivo y todos los demás se convierten en cazadores. 📍 Ubicación Mapa de Pandora ⚠️ Reglas del evento Para mantener la pelea justa e intensa, estas funciones están desactivadas durante el evento: Teletransporte Invocando Ayudante externo 🧠 Cómo funciona 1. La Caja de Pandora aparece en el mapa. 2. El jugador que lo recoge se convierte en el Asesino . 3. El Asesino debe sobrevivir durante 10 minutos mientras todos los jugadores intentan derrotarlo. 4. Si el Asesino muere, la Caja Pandora se transfiere al jugador que lo mató. 5. Sobrevive los 10 minutos completos para reclamar las recompensas. 🎁 Recompensas (si sobrevives 10 minutos) Recompensas de la Caja Pandora Jewel of Luck Jewel of Excellent Joya de Nivel Joya de Plenitud Recompensas adicionales 50 puntos de caza 2000 wCoins"
+  },
+  {
+    "title": "⚔️ Todos contra Todos (All vs All)",
+    "path": "/pvp-events/all-vs-all",
+    "group": "⚔️ EVENTOS PVP",
+    "content": "⚔️ Todos contra Todos El Evento Todos contra Todos (AVA) es un emocionante e intenso evento PvP en MU Online que se parece mucho a un Death Match , donde el objetivo es ser el último jugador en pie. Así es como funciona: Resumen del evento: Objetivo : Ser el último jugador vivo eliminando a todos los oponentes en la arena. Jugadores mínimos : el evento requiere al menos 5 jugadores para comenzar, pero puede acomodar a más jugadores para batallas más grandes. Vidas : Cada jugador comienza con 3 vidas . Si un jugador pierde las 3 vidas, será eliminado del evento y teletransportado fuera de la arena. Reglas PvP : los jugadores participan en combates todos contra todos, lo que significa que todos están uno contra el otro. No hay alianzas y cada jugador juega por sí mismo. Arena : el evento se lleva a cabo en una arena PvP designada donde los jugadores pueden luchar. Características especiales: Obtención de artículos : durante todo el evento, joyas estándar (como Jewel of Chaos , Jewel of Soul y Jewel of Life ) caerán aleatoriamente al suelo. Estos elementos se pueden recolectar para mejorar tu personaje o crear elementos durante el evento. Gestión de vidas : los jugadores deben ser estratégicos con sus vidas. Si bien puedes luchar agresivamente, es fundamental gestionar cuidadosamente las vidas que te quedan. Si te eliminan antes de tiempo, te perderás la gran recompensa. Recompensas para el último jugador en pie: El jugador que logre sobrevivir y ser el último en pie recibirá un generoso conjunto de recompensas para ayudarlo a progresar en el juego: 1. Caja de maestría (mayor) : este artículo contiene elementos valiosos y potenciadores, y es muy codiciado en el juego. 2. 10,000 GP (Puntos de juego) : una cantidad considerable de GP, que se puede usar para diversas compras dentro del juego. 3. Ruud : Una moneda utilizada en el juego para transacciones especiales y adquisición de objetos poderosos. 4. Cristal de desastre : un elemento único que puede tener varios usos en el juego, como mejorar equipos o fabricar objetos. 5. Jewel of Excellent : Una joya poderosa que se usa para aumentar las posibilidades de crear artículos excelentes o mejorar el equipo. 6. Jewel of Luck : Este elemento mejora las posibilidades de mejoras exitosas y puede usarse para mejorar la tasa de éxito al crear elementos o mejorar equipos. Consejos de estrategia: La supervivencia es clave : concéntrate en sobrevivir y evitar que te maten desde el principio. Aprovecha las caídas y la oportunidad de ganar objetos mientras gestionas tus vidas con cuidado. Elige tus peleas : dado que es un juego todos contra todos, intenta apuntar a los jugadores más débiles o participar en batallas solo cuando estés seguro de que puedes ganar. Utiliza las recompensas : recolecta joyas y otros elementos que aparecen durante el evento para tener una ventaja sobre otros jugadores. Estos elementos pueden cambiar el rumbo a su favor. El Evento Todos contra Todos es una excelente manera de realizar pruebas Mejora tus habilidades PvP y gana valiosas recompensas, pero requiere estrategia, buenas habilidades de combate y un poco de suerte."
+  },
+  {
+    "title": "Conquistar Mapas con Clan",
+    "path": "/pvp-events/conquer-maps-with-guild",
+    "group": "⚔️ EVENTOS PVP",
+    "content": "Conquistar mapas con gremio 🛡️ Conquista mapas con gremio (bonificaciones) En cada mapa de conquista, hay una Estatua de Piedra . Tu gremio debe protegerlo de otros gremios ; espera peleas PvP y acción sin parar mientras mantienes el control. Mapa Tasa de experiencia Tasa de caída de artículos Artículo excelente Tasa de caída Dinero Tarifa Arena 10 PLACEHOLDER 20 0 10 10 Profundo Mazmorra 0 15 PLACEHOLDER 35 0 0 Atlans Abismo 15 0 0 10 Escocés Cañón 0 0 0 20 Carmesí Ícaro 20 0 PLACEHOLDER 71 0 0 Gris Aida 10 10 PLACEHOLDER 83 10 10"
+  },
+  {
+    "title": "🏰 Inicio - Sitio de Castillo",
+    "path": "/castle-siege",
+    "group": "🏰 SITIO DEL CASTILLO (CASTLE SIEGE)",
+    "content": "🏰 ASEDIO DEL CASTILLO Tierra de pruebas Mezcla senior"
+  },
+  {
+    "title": "Tierra de Pruebas (Land of Trials)",
+    "path": "/castle-siege/land-of-trials",
+    "group": "🏰 SITIO DEL CASTILLO (CASTLE SIEGE)",
+    "content": "Tierra de pruebas 🏰 Caídas de artículos en Land of Trials Al cultivar dentro de Tierra de Pruebas , los jugadores pueden recolectar los siguientes elementos: ✅ Gotas Comunes Jewel of Bless Jewel of Soul Jewel of Chaos Jewel of Life Jewel of Creation Piedra preciosa Joya del Guardián Uriel Pluma Sentencia de oro 🎯 Tasas especiales de aparición de monstruos Además de los elementos anteriores, los monstruos en Tierra de Pruebas tienen posibilidades de aparición únicas: | Tipo de caída | Oportunidad | | | | | Objetos antiguos aleatorios | 0,3% | | Artículos excelentes | 0,5% | ⭐ Por qué es importante la tierra de las pruebas La Tierra de las Pruebas es una de las recompensas más valiosas para los gremios, porque proporciona una gran ventaja para cultivar materiales raros y artículos de alto valor. Con acceso exclusivo, el gremio conquistador (y sus aliados) puede obtener las mejores recompensas, mejorar su poder general y prepararse de manera más efectiva para futuras batallas de Castle Siege . Este mapa promueve: 🤝 Trabajo en equipo ⚔️ Concurso 🧠 Juego estratégico de gremio Convirtiéndolo en una parte clave de la progresión final de MU Online."
+  },
+  {
+    "title": "Combinación del Senior",
+    "path": "/castle-siege/senior-mix",
+    "group": "🏰 SITIO DEL CASTILLO (CASTLE SIEGE)",
+    "content": "Mezcla para personas mayores 🧪 Mezcla para personas mayores La Senior Mix otorga 1 artículo aleatorio de un grupo de recompensas especial. 🎁 Posibles recompensas Piedra de mejora de artefacto Caja de maestría (menor) Caja de maestría (mediana) Caja de Maestría (Mayor) Boleto de Tierras Agrícolas Emblema del pentagrama Piedra de la evolución Jewel of Luck Jewel of Excellent Joya de Plenitud Joya de Nivel 🔒Requisitos para acceder a Senior Mix Solo el Guild Master puede realizar la Senior Mix . ✅ Materiales Requeridos | Artículo | Cantidad | | | | | Jewel of Bless | 30 | | Jewel of Soul | 30 | | Joya del Guardián | 30 | 📝 Nota Las recompensas y tasas de obtención de Senior Mix pueden cambiar con futuras actualizaciones del servidor.\\ Consulte siempre esta página de guía para obtener la información más reciente ."
+  },
+  {
+    "title": "🗺️ Miscelánea",
+    "path": "/misc",
+    "group": "🗺️ VARIOS",
+    "content": "🗺️ VARIOS"
+  },
+  {
+    "title": "🎄 Inicio - Navidad",
+    "path": "/christmas-events",
+    "group": "🎄 EVENTOS NAVIDEÑOS",
+    "content": "🎄EVENTOS DE NAVIDAD 🎁 Evento en solitario 🎆 Evento de gremio"
+  },
+  {
+    "title": "🎁 Evento Individual",
+    "path": "/christmas-events/solo-event",
+    "group": "🎄 EVENTOS NAVIDEÑOS",
+    "content": "🎁 Evento en solitario 🎄 Evento en solitario: Goblin ¡Caza! 🎁 ¡Derrota a tantos Duendes Malditos como puedas y recoge los Regalos de Navidad robados que caen!\\ Del 1 al 26 de diciembre , los 10 mejores jugadores con el mayor número de regalos de Navidad recibirán recompensas increíbles. 📍 Horario y ubicación del evento Mapa: Lorencia, Devias y Noria Invasiones: Cada 4 horas (6 veces por día) Período del evento: Inicio: 2025 12 01 Fin: 2025 12 26 a las 17:00 (hora del servidor) ⚔️ Mecánica del evento Cada invasión incluye: 1× Santa Maldito 50× Duendes Malditos Recompensas por muerte: Maldito Goblin: 🎁 1× Regalo de Navidad 💎 150 Ruud 🪙 15 WC Santa maldito: 💎 5,000 Ruud 🪙 500 WC 📦 Requisitos de participación Todos los jugadores deben depositar los regalos de Navidad recolectados en su Bóveda de artículos . Fecha límite de envío: 2025 12 26 a las 16:59 (hora del servidor) Después de este tiempo, el evento Santa Maldito quedará deshabilitado. Los artículos de regalo de Navidad no son comercializables . ✔️ Verificación y distribución de premios El equipo de administración: Validar el recuento de regalos de Navidad de cada jugador. Anunciar los 10 mejores ganadores. Entrega del premio: Entre el 26 y 27 de diciembre (según las circunstancias). 🏆 Las 10 mejores recompensas 🥇 1er lugar 2.000.000 Ruud 50.000 WC 5× Entradas a la Isla Granja 1× Alas de Nivel 5 de tu elección 🥈 2do lugar 1.000.000 Ruud 30,000 WC 3× Entradas a la Isla Granja 1× Alas de Nivel 5 de tu elección 🥉 3er lugar 500.000 Ruud 20,000 WC 1× Entrada a la Isla Granja 1× Alas de Nivel 5 de tu elección 🎖️ 4to 6to lugar 300.000 Ruud 5,000 WC 🎖️ 7º 10º lugar 200.000 Ruud 3000 WC 🎅 ¡Prepárate para la batalla! Caza a los duendes, recoge sus regalos robados y asegura tu lugar entre los 10 mejores campeones de la temporada navideña. ¡Buena suerte, guerreros! ⚔️"
+  },
+  {
+    "title": "🎆 Evento de Clan",
+    "path": "/christmas-events/guild-event",
+    "group": "🎄 EVENTOS NAVIDEÑOS",
+    "content": "🎆 Evento del gremio 🎆 Evento de gremio: ¡Carrera de recolección de petardos! 🎇 ¡Prepara tu gremio para la celebración del Año Nuevo! Trabajen juntos para recolectar tantos petardos como sea posible.\\ ¡El 31 de diciembre , los 3 mejores gremios obtendrán enormes recompensas! Fecha de inicio del evento: 2025 12 01 📜 Reglas principales 🎯 Objetivo Recoge la mayor cantidad de Petardos antes de la fecha límite de envío final. ⏳ Duración del evento Fecha de finalización: 2025 12 31 a las 17:00 (hora del servidor) 📦 Requisitos de envío Todos los petardos deben entregarse al Guild Master . Todos los artículos deben almacenarse dentro del Banco de artículos del Guild Master . Fecha límite de envío: 2025 12 31 a las 10:59 (hora del servidor)\\ \\& xNAN; No se aceptarán envíos tardíos. Los lanzamientos de petardos se deshabilitarán después de la fecha límite. ✔️ Verificación y distribución de premios La administración revisará todos los envíos y verificará los recuentos de Firecracker. Los ganadores serán anunciados después de la verificación. Distribución de premios: Del 1 al 2 de enero (según las circunstancias) Las recompensas se entregarán directamente al Guild Master , quien es responsable de distribuirlas dentro del gremio. 🏆 Las 3 mejores recompensas del gremio 🥇 1er lugar 300.000 WC 8× Entradas a la Isla Granja 4× Alas de Nivel 5 de tu elección 🥈 2do lugar 150.000 WC 6× Entradas a la Isla Granja 2× Alas de Nivel 5 de tu elección 🥉 3er lugar 50.000 WC 4× Entradas a la Isla Granja 1× Alas de Nivel 5 de tu elección 🎉 ¡Prepárate para la batalla! ¡Reúne a tu gremio, reúne petardos y asciende a lo más alto de la clasificación! ¡Buena suerte, campeones! 💥"
+  },
+  {
+    "title": "🐣 Inicio - Pascua",
+    "path": "/easter-events",
+    "group": "🐣 EVENTOS DE PASCUA",
+    "content": "🐣🐇EVENTOS DE PASCUA 🐇Evento de Pascua en solitario 🐣Donar bonificación de wCoin"
+  },
+  {
+    "title": "🐇 Evento Individual de Pascua",
+    "path": "/easter-events/solo-easter-event",
+    "group": "🐣 EVENTOS DE PASCUA",
+    "content": "🐇Evento de Pascua en solitario ¡Caza a los conejos! ¿Cómo funciona? Cada 4 horas, aparecerán 50 conejos enojados en todo el servidor. ¡Por cada conejo que mates, recibirás la friolera de 1000 Ruud !\\ Aparecerán aleatoriamente en uno de los siguientes mapas: Lorencia, Noria o Elbeland . ¡Cazalos y hazte rico! Importante: Este evento es perfecto para jugadores que aún no son lo suficientemente fuertes como para matar fácilmente monstruos Elite . 🕒 Duración del evento: Inicio: 2025 04 20 12:00 \\ Finaliza: 2025 04 27 00:00 ¡Caja de Colección de Pascua! ¡Recoge tantas Cajas de Regalo de Pascua como puedas!\\ Cuando finalice el evento, toma una captura de pantalla que muestre la cantidad de cuadros que has reunido y publícala en el canal de Eventos de Discord, incluido tu IGN. ¡IMPORTANTE! La captura de pantalla debe cargarse antes de que finalice el evento; los envíos tardíos no se contarán. ¡Los coleccionistas más dedicados ganarán increíbles recompensas ! Las 10 mejores recompensas: 1. 🥇 700k Ruud, 30k WC, 1x 5ta Ala (tu elección) 2. 🥈 500k Ruud, 25k WC, 1x 5ta Ala (tu elección) 3. 🥉 300k Ruud, 20k WC, 1x 5ta Ala (tu elección) 4. 150k Ruud, 15k WC, 1x 4ta Ala (tu elección) 5. 150k Ruud, 15k WC, 1x 4ta Ala (tu elección) 6. 100k Ruud, 10k WC 7. 100k Ruud, 10k WC 8. 75k Ruud, 5k WC 9. 75k Ruud, 5k WC 10. 75k Ruud, 5k WC 🕒 Duración del evento: Inicio: 2025 04 20 12:00 \\ Finaliza: 2025 04 27 00:00 Importante: La Caja de Pascua no es transable."
+  },
+  {
+    "title": "🐣 Bono por Donación de wCoins",
+    "path": "/easter-events/donate-wcoin-bonus",
+    "group": "🐣 EVENTOS DE PASCUA",
+    "content": "🐣Bono de donación de monedas :nest\\ with\\ eggs: Bono de donación de WCoins: ¡Promoción de Navidad! 🎁 ¡Celebre las fiestas con una promoción especial WCoin bono ! Desde 2025 04 20 hasta 2025 04 27 , ¡disfruta de +35% WCoins adicionales en todas las compras! 🕒 ¡Date prisa! Esta promoción está disponible solo hasta 2025 04 27 . \\ 💳 ¡Aumenta tus WCoins hoy y disfruta de más poder por menos! ¡Felices vacaciones! ✨"
+  }
+]
